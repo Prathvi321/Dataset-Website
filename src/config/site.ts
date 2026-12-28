@@ -29,7 +29,7 @@ export const SITE_CONFIG = {
   huggingfaceUrl:
     rawHfUrl && rawHfUrl.length > 0
       ? rawHfUrl
-      : 'https://huggingface.co/datasets/Prathvi321/mechanical-cad-dataset',
+      : 'https://huggingface.co/datasets/Prathvi892/CAD-Dataset',
   datasetBaseUrl:
     rawDatasetBase && rawDatasetBase.length > 0
       ? rawDatasetBase.replace(/\/+$/, '')

@@ -10,7 +10,7 @@ interface Hero3DShowcaseProps {
 }
 
 export function Hero3DShowcase({ manifestMachines }: Hero3DShowcaseProps) {
-  const [selectedCode, setSelectedCode] = useState<string>('BV100');
+  const [selectedCode, setSelectedCode] = useState<string>('EGP20');
 
   const activeMachine = useMemo(() => {
     return (
@@ -41,17 +41,26 @@ export function Hero3DShowcase({ manifestMachines }: Hero3DShowcaseProps) {
         <div className="flex flex-wrap gap-1.5">
           {MACHINES_OVERVIEW.map((machine) => {
             const active = machine.code === activeMachine.code;
+            const hasAnim = machine.code !== 'BV100';
             return (
               <button
                 key={machine.code}
                 type="button"
                 onClick={() => setSelectedCode(machine.code)}
-                className={`rounded-lg border px-3 py-1.5 font-mono text-xs font-medium transition-all ${
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 font-mono text-xs font-medium transition-all duration-200 active:scale-[0.97] ${
                   active
-                    ? 'border-[#2563EB] bg-[#2563EB] text-white shadow-xs'
-                    : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50'
+                    ? 'border-[#2563EB] bg-[#2563EB] text-white shadow-sm'
+                    : 'border-slate-200 bg-white text-slate-700 hover:-translate-y-0.5 hover:border-blue-300 hover:bg-slate-50 hover:shadow-xs'
                 }`}
               >
+                {hasAnim && (
+                  <span
+                    className={`h-1.5 w-1.5 rounded-full ${
+                      active ? 'bg-emerald-300' : 'bg-emerald-500'
+                    }`}
+                    title="Animated mechanism"
+                  />
+                )}
                 {machine.code}
               </button>
             );

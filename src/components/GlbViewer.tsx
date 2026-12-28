@@ -129,7 +129,7 @@ export function GlbViewer({
       alpha: false,
       powerPreference: 'high-performance',
     });
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
     renderer.setSize(width, height);
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.05;
@@ -173,9 +173,31 @@ export function GlbViewer({
     gridRef.current = grid;
 
     let mixer: THREE.AnimationMixer | null = null;
+    let hasAnimations = false;
     let disposed = false;
+    let isVisible = true;
+    let needsRender = true;
     let animFrameId = 0;
     const clock = new THREE.Clock();
+
+    const scheduleRender = () => {
+      needsRender = true;
+    };
+    controls.addEventListener('change', scheduleRender);
+
+    const visibilityObserver = new IntersectionObserver(
+      (entries) => {
+        const entry = entries[0];
+        if (!entry) return;
+        isVisible = entry.isIntersecting;
+        if (isVisible) {
+          clock.getDelta();
+          needsRender = true;
+        }
+      },
+      { threshold: 0.05 }
+    );
+    visibilityObserver.observe(container);
 
     const loader = new GLTFLoader();
 
@@ -259,12 +281,14 @@ export function GlbViewer({
           });
 
           const animCount = gltf.animations?.length ?? 0;
+          hasAnimations = animCount > 0;
           if (animCount > 0) {
             mixer = new THREE.AnimationMixer(gltf.scene);
             for (const clip of gltf.animations) {
               mixer.clipAction(clip).play();
             }
           }
+          needsRender = true;
 
           setStats({
             meshes,
@@ -309,18 +333,32 @@ export function GlbViewer({
     const animate = () => {
       if (disposed) return;
       animFrameId = requestAnimationFrame(animate);
+      if (!isVisible) return;
+
       const delta = clock.getDelta();
-      if (mixer && playingRef.current) {
+      const isAnimating = Boolean(mixer && hasAnimations && playingRef.current);
+      const controlsMoved = controls.update();
+
+      if (isAnimating && mixer) {
         mixer.update(delta);
+        needsRender = true;
       }
-      controls.update();
-      renderer.render(scene, camera);
+      if (autoRotate || controlsMoved) {
+        needsRender = true;
+      }
+
+      if (needsRender) {
+        renderer.render(scene, camera);
+        needsRender = false;
+      }
     };
     animate();
 
     return () => {
       disposed = true;
       cancelAnimationFrame(animFrameId);
+      controls.removeEventListener('change', scheduleRender);
+      visibilityObserver.disconnect();
       resizeObserver.disconnect();
       controls.dispose();
       if (modelRootRef.current) {

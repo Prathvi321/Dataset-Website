@@ -178,7 +178,7 @@ export function HomePage() {
                 <div className="flex flex-wrap items-center gap-3 pt-1">
                   <Link
                     to="/dataset"
-                    className="inline-flex items-center gap-2 rounded-lg bg-[#2563EB] px-4 py-2.5 text-sm font-medium text-white shadow-xs transition-colors hover:bg-blue-700"
+                    className="inline-flex items-center gap-2 rounded-lg bg-[#2563EB] px-4 py-2.5 text-sm font-medium text-white shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md active:scale-[0.98]"
                   >
                     Explore Dataset Files
                     <ArrowRight className="h-4 w-4" />
@@ -187,7 +187,7 @@ export function HomePage() {
                     href={SITE_CONFIG.huggingfaceUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-[#0F172A] transition-colors hover:bg-slate-50"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-[#0F172A] transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:bg-slate-50 hover:shadow-xs active:scale-[0.98]"
                   >
                     Hugging Face
                     <ExternalLink className="h-3.5 w-3.5 text-slate-400" />
@@ -206,9 +206,9 @@ export function HomePage() {
                     return (
                       <div
                         key={pillar.title}
-                        className="flex gap-3.5 rounded-xl border border-slate-200 bg-[#F8FAFC] p-3.5"
+                        className="group flex gap-3.5 rounded-xl border border-slate-200 bg-[#F8FAFC] p-3.5 transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:bg-white hover:shadow-sm"
                       >
-                        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-white text-[#2563EB]">
+                        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-white text-[#2563EB] transition-colors duration-200 group-hover:border-[#2563EB] group-hover:bg-[#2563EB] group-hover:text-white">
                           <Icon className="h-4 w-4" />
                         </div>
                         <div className="space-y-0.5">
@@ -309,9 +309,9 @@ export function HomePage() {
               return (
                 <div
                   key={industry.title}
-                  className="flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-5 shadow-xs transition-colors hover:border-slate-300"
+                  className="group flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-5 shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-blue-300 hover:shadow-md"
                 >
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#2563EB]/10 text-[#2563EB]">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#2563EB]/10 text-[#2563EB] transition-colors duration-200 group-hover:bg-[#2563EB] group-hover:text-white">
                     <Icon className="h-5 w-5" />
                   </div>
                   <h3 className="text-base font-semibold text-[#0F172A]">
@@ -355,7 +355,7 @@ export function HomePage() {
                 <Link
                   key={machine.code}
                   to={`/dataset?machine=${encodeURIComponent(machine.code)}`}
-                  className="group flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 shadow-xs transition-all hover:border-[#2563EB]/50 hover:shadow-sm"
+                  className="group flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-6 shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-[#2563EB]/60 hover:shadow-md"
                 >
                   <div className="space-y-3">
                     <div className="flex items-center justify-between gap-2">
