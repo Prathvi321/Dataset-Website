@@ -1,0 +1,106 @@
+export interface MachineFallbackInfo {
+  id: string;
+  code: string;
+  name: string;
+  folder: string;
+  category: string;
+  summary: string;
+  kinematics: string;
+  materials: string;
+  defaultGlbPath: string;
+  animatedGlbPath: string;
+}
+
+const rawDatasetBase = (
+  import.meta.env.VITE_DATASET_BASE_URL as string | undefined
+)?.trim();
+
+const rawHfUrl = (
+  import.meta.env.VITE_HF_DATASET_URL as string | undefined
+)?.trim();
+
+export const SITE_CONFIG = {
+  brandName: 'Mechanical Intelligence CAD Dataset',
+  shortName: 'MechIntel CAD',
+  tagline:
+    'Multi-modal mechanical engineering dataset uniting B-Rep geometry, kinematic physics, and material science.',
+  websiteGithubUrl: 'https://github.com/Prathvi321/Dataset-Website',
+  datasetGithubUrl: 'https://github.com/Prathvi321/Dataset',
+  huggingfaceUrl:
+    rawHfUrl && rawHfUrl.length > 0
+      ? rawHfUrl
+      : 'https://huggingface.co/datasets/Prathvi321/mechanical-cad-dataset',
+  datasetBaseUrl:
+    rawDatasetBase && rawDatasetBase.length > 0
+      ? rawDatasetBase.replace(/\/+$/, '')
+      : '/dataset',
+} as const;
+
+/**
+ * Resolve a dataset-relative path (e.g. "machines/machine_001_bench_vise/assembly.glb")
+ * against VITE_DATASET_BASE_URL (defaulting to "/dataset" in local dev/preview).
+ */
+export function resolveAssetUrl(relativePath: string): string {
+  const clean = relativePath.replace(/^\/+/, '');
+  if (!clean) return SITE_CONFIG.datasetBaseUrl;
+  const encoded = clean
+    .split('/')
+    .map((segment) => encodeURIComponent(segment))
+    .join('/');
+  return `${SITE_CONFIG.datasetBaseUrl}/${encoded}`;
+}
+
+export const MACHINES_OVERVIEW: MachineFallbackInfo[] = [
+  {
+    id: 'machine_001_bench_vise',
+    code: 'BV100',
+    name: 'Precision Bench Vise',
+    folder: 'machines/machine_001_bench_vise',
+    category: 'Clamping & Leadscrew Mechanism',
+    summary:
+      'Heavy-duty cast-iron and hardened-steel bench vise with Acme leadscrew actuation, sliding jaw, and replaceable serrated jaw plates.',
+    kinematics: '1-DOF rotational-to-linear screw translation (leadscrew pitch & jaw travel)',
+    materials: 'Ductile Cast Iron, AISI 4140 Alloy Steel, SAE 660 Bronze',
+    defaultGlbPath: 'machines/machine_001_bench_vise/assembly_full.glb',
+    animatedGlbPath: 'machines/machine_001_bench_vise/assembly_exploded.glb',
+  },
+  {
+    id: 'machine_002_external_gear_pump',
+    code: 'EGP20',
+    name: 'External Gear Pump',
+    folder: 'machines/machine_002_external_gear_pump',
+    category: 'Hydraulic Fluid Power',
+    summary:
+      'Positive-displacement external spur gear pump with precision housing, drive/idler shafts, involute gears, and elastomer seals.',
+    kinematics: 'Coupled 1:1 counter-rotating involute gear mesh with shaft bearings',
+    materials: '6061-T6 Aluminum, 20MnCr5 Case-Hardened Steel, Viton FKM',
+    defaultGlbPath: 'machines/machine_002_external_gear_pump/assembly_full.glb',
+    animatedGlbPath: 'machines/machine_002_external_gear_pump/gear_motion.glb',
+  },
+  {
+    id: 'machine_003_geneva_drive',
+    code: 'GD04-R2',
+    name: '4-Slot Geneva Drive',
+    folder: 'machines/machine_003_geneva_drive',
+    category: 'Intermittent Indexing Mechanism',
+    summary:
+      'Four-slot external Geneva intermittent indexing mechanism converting continuous crank rotation into precise 90-degree stepped motion.',
+    kinematics: 'Intermittent 4:1 indexing dwell-motion cycle with locking crescent',
+    materials: '4140 Pre-Hardened Steel, C93200 Bearing Bronze, 6061-T6 Frame',
+    defaultGlbPath: 'machines/machine_003_geneva_drive/assembly_full.glb',
+    animatedGlbPath: 'machines/machine_003_geneva_drive/GD04-Motion.glb',
+  },
+  {
+    id: 'machine_004_piston_crank',
+    code: 'SC50',
+    name: 'Slider-Crank Piston Assembly',
+    folder: 'machines/machine_004_piston_crank',
+    category: 'Reciprocating Powertrain',
+    summary:
+      'Single-cylinder reciprocating slider-crank mechanism featuring crankshaft, connecting rod, wrist pin, piston rings, and cylinder block.',
+    kinematics: 'Continuous crank rotation coupled to sinusoidal piston reciprocation',
+    materials: '4340 Forged Steel, A356 Cast Aluminum, Cast Iron Rings',
+    defaultGlbPath: 'machines/machine_004_piston_crank/assembly_full.glb',
+    animatedGlbPath: 'machines/machine_004_piston_crank/SC50-Motion.glb',
+  },
+];

@@ -1,0 +1,61 @@
+export function formatBytes(bytes?: number): string {
+  if (bytes === undefined || bytes === null || Number.isNaN(bytes)) return '—';
+  if (bytes === 0) return '0 B';
+  const units = ['B', 'KB', 'MB', 'GB', 'TB'];
+  const idx = Math.min(Math.floor(Math.log(bytes) / Math.log(1024)), units.length - 1);
+  const val = bytes / Math.pow(1024, idx);
+  return `${val >= 10 || idx === 0 ? val.toFixed(0) : val.toFixed(1)} ${units[idx]}`;
+}
+
+export type InspectorKind = 'glb' | 'code' | 'image' | 'video' | 'pdf' | 'npz' | 'unsupported';
+
+const CODE_EXTENSIONS = new Set([
+  '.py',
+  '.cpp',
+  '.c',
+  '.h',
+  '.hpp',
+  '.json',
+  '.jsonl',
+  '.csv',
+  '.md',
+  '.txt',
+  '.step',
+  '.stp',
+  '.yaml',
+  '.yml',
+]);
+
+const IMAGE_EXTENSIONS = new Set(['.png', '.svg', '.jpg', '.jpeg', '.webp']);
+
+export function getExtension(pathOrName: string): string {
+  const clean = pathOrName.split('?')[0];
+  const lastDot = clean.lastIndexOf('.');
+  if (lastDot === -1) return '';
+  return clean.slice(lastDot).toLowerCase();
+}
+
+export function getInspectorKind(extOrPath: string): InspectorKind {
+  const ext = extOrPath.startsWith('.') ? extOrPath.toLowerCase() : getExtension(extOrPath);
+  if (ext === '.glb' || ext === '.gltf') return 'glb';
+  if (ext === '.mp4' || ext === '.webm') return 'video';
+  if (ext === '.pdf') return 'pdf';
+  if (ext === '.npz') return 'npz';
+  if (IMAGE_EXTENSIONS.has(ext)) return 'image';
+  if (CODE_EXTENSIONS.has(ext)) return 'code';
+  return 'unsupported';
+}
+
+export type MachineCode = 'BV100' | 'EGP20' | 'GD04-R2' | 'SC50';
+
+export function matchesMachineFilter(filePath: string, machineCode: string): boolean {
+  if (!machineCode || machineCode === 'ALL') return true;
+  const upper = filePath.toUpperCase();
+  const codeUpper = machineCode.toUpperCase();
+  if (upper.includes(codeUpper)) return true;
+  if (codeUpper === 'BV100' && upper.includes('MACHINE_001_BENCH_VISE')) return true;
+  if (codeUpper === 'EGP20' && upper.includes('MACHINE_002_EXTERNAL_GEAR_PUMP')) return true;
+  if (codeUpper === 'GD04-R2' && upper.includes('MACHINE_003_GENEVA_DRIVE')) return true;
+  if (codeUpper === 'SC50' && upper.includes('MACHINE_004_PISTON_CRANK')) return true;
+  return false;
+}
