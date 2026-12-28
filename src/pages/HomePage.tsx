@@ -14,7 +14,6 @@ import {
 } from 'lucide-react';
 import { MACHINES_OVERVIEW, SITE_CONFIG } from '../config/site';
 import { useManifest } from '../hooks/useManifest';
-import { formatBytes } from '../utils/format';
 
 const ENGINEERING_TRIAD = [
   {
@@ -126,34 +125,15 @@ function renderComparisonCell(val: boolean | string) {
 export function HomePage() {
   const { manifest } = useManifest();
 
-  const totalFiles = manifest?.summary.total_files;
-  const totalSize = manifest?.summary.total_size_bytes;
-
   return (
     <div className="bg-[#F8FAFC]">
       {/* TOP: Minimalist Whiteboard Hero + All 3 MVP Pillars at First Glance */}
       <section className="bg-whiteboard border-b border-slate-200">
-        <div className="mx-auto w-full max-w-[1680px] px-5 py-10 sm:px-8 lg:px-12 lg:py-14">
-          <div className="flex flex-col gap-10">
+        <div className="mx-auto w-full max-w-[1680px] px-5 py-10 sm:px-8 lg:px-12 lg:py-12">
+          <div className="flex flex-col gap-9">
             {/* Hero Header Row */}
             <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-              <div className="max-w-3xl space-y-4">
-                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1 font-mono text-xs font-medium text-[#2563EB] shadow-2xs">
-                  <span>Stage-5 Relational CAD Benchmark</span>
-                  {totalFiles ? (
-                    <>
-                      <span className="text-slate-300">&bull;</span>
-                      <span className="text-slate-600">{totalFiles.toLocaleString()} files</span>
-                    </>
-                  ) : null}
-                  {totalSize ? (
-                    <>
-                      <span className="text-slate-300">&bull;</span>
-                      <span className="text-slate-600">{formatBytes(totalSize)}</span>
-                    </>
-                  ) : null}
-                </div>
-
+              <div className="max-w-3xl space-y-3">
                 <h1 className="text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl lg:text-5xl">
                   {SITE_CONFIG.brandName}
                 </h1>
@@ -189,14 +169,9 @@ export function HomePage() {
 
             {/* Engineering Triad MVP: 3-Column First-Glance Grid */}
             <div className="space-y-3">
-              <div className="flex items-center justify-between">
-                <h2 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
-                  Engineering Triad MVP
-                </h2>
-                <span className="hidden font-mono text-xs text-slate-400 sm:inline">
-                  4 Machines &bull; 59 Unique Parts &bull; 13 Formats &bull; 100% Original IP
-                </span>
-              </div>
+              <h2 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
+                Engineering Triad MVP
+              </h2>
 
               <div className="grid gap-5 md:grid-cols-3">
                 {ENGINEERING_TRIAD.map((pillar) => {

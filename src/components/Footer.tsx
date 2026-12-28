@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Box, ExternalLink } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 import { SITE_CONFIG } from '../config/site';
 
 export function Footer() {
@@ -8,10 +8,12 @@ export function Footer() {
       <div className="mx-auto w-full max-w-[1680px] px-5 py-10 sm:px-8 lg:px-12">
         <div className="grid gap-8 md:grid-cols-3">
           <div className="space-y-3">
-            <div className="flex items-center gap-2">
-              <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[#2563EB] text-white">
-                <Box className="h-4 w-4" />
-              </span>
+            <div className="flex items-center gap-2.5">
+              <img
+                src="/mategraph-logo.svg"
+                alt="MateGraph Logo"
+                className="h-7 w-7"
+              />
               <span className="text-sm font-semibold text-[#0F172A]">
                 {SITE_CONFIG.brandName}
               </span>
@@ -77,17 +79,6 @@ export function Footer() {
                   className="inline-flex items-center gap-1.5 hover:text-[#2563EB]"
                 >
                   Dataset GitHub Repository
-                  <ExternalLink className="h-3.5 w-3.5 text-slate-400" />
-                </a>
-              </li>
-              <li>
-                <a
-                  href={SITE_CONFIG.websiteGithubUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 hover:text-[#2563EB]"
-                >
-                  Website Source Repository
                   <ExternalLink className="h-3.5 w-3.5 text-slate-400" />
                 </a>
               </li>

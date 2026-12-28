@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Check, Copy, FileCode2, WrapText, Loader2, AlertCircle } from 'lucide-react';
+import { Check, Copy, FileCode2, WrapText, AlertCircle } from 'lucide-react';
 import { formatBytes, getExtension } from '../utils/format';
 
 interface CodeViewerProps {
@@ -200,8 +200,12 @@ export function CodeViewer({ url, fileName, fileSize }: CodeViewerProps) {
 
       {/* Body */}
       {loading ? (
-        <div className="flex h-72 items-center justify-center gap-2 bg-[#F8FAFC]">
-          <Loader2 className="h-5 w-5 animate-spin text-[#2563EB]" />
+        <div className="flex h-72 flex-col items-center justify-center gap-2.5 bg-[#F8FAFC]">
+          <img
+            src="/gear-spinner.svg"
+            alt="Loading file"
+            className="h-9 w-9 select-none"
+          />
           <span className="font-mono text-xs text-slate-500">
             Loading {fileName}...
           </span>

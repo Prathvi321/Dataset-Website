@@ -5,7 +5,6 @@ import {
   Eye,
   FileQuestion,
   FolderTree,
-  Loader2,
 } from 'lucide-react';
 import { CodeViewer } from '../components/CodeViewer';
 import { FileTree } from '../components/FileTree';
@@ -220,8 +219,12 @@ export function DatasetPage() {
       </div>
 
       {loading ? (
-        <div className="flex h-96 flex-col items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white">
-          <Loader2 className="h-6 w-6 animate-spin text-[#2563EB]" />
+        <div className="flex h-96 flex-col items-center justify-center gap-3 rounded-xl border border-slate-200 bg-white">
+          <img
+            src="/gear-spinner.svg"
+            alt="Loading dataset manifest"
+            className="h-10 w-10 select-none"
+          />
           <span className="font-mono text-xs text-slate-500">
             Loading /dataset-manifest.json...
           </span>

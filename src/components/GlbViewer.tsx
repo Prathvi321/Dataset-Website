@@ -10,7 +10,6 @@ import {
   RotateCcw,
   Box,
   Layers,
-  Loader2,
   AlertCircle,
 } from 'lucide-react';
 
@@ -456,10 +455,14 @@ export function GlbViewer({
         <div ref={containerRef} className="h-full w-full cursor-grab active:cursor-grabbing" />
 
         {loading && (
-          <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-[#F1F5F9]/85 backdrop-blur-xs">
-            <Loader2 className="h-6 w-6 animate-spin text-[#2563EB]" />
+          <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[#F1F5F9]/85 backdrop-blur-xs">
+            <img
+              src="/gear-spinner.svg"
+              alt="Loading 3D model"
+              className="h-11 w-11 select-none"
+            />
             <span className="font-mono text-xs text-slate-600">
-              Loading GLB geometry &amp; PMREM studio lighting...
+              Loading 3D GLB geometry...
             </span>
           </div>
         )}
