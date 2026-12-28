@@ -148,7 +148,7 @@ export function HomePage() {
                   <strong className="font-semibold text-[#0F172A]">B-Rep geometry</strong>,{' '}
                   <strong className="font-semibold text-[#0F172A]">kinematic physics</strong>, and{' '}
                   <strong className="font-semibold text-[#0F172A]">material science</strong> across
-                  four complete industrial mechanisms.
+                  six complete industrial mechanisms.
                 </p>
               </div>
 
@@ -333,7 +333,7 @@ export function HomePage() {
           </div>
         </div>
 
-        {/* 4 Included Machines */}
+        {/* 6 Included Machines */}
         <div className="space-y-5">
           <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
             <div className="space-y-1.5">
@@ -341,7 +341,7 @@ export function HomePage() {
                 Stage-5 Assemblies
               </span>
               <h2 className="text-2xl font-bold tracking-tight text-[#0F172A]">
-                4 Included Mechanical Systems
+                6 Included Mechanical Systems
               </h2>
             </div>
             <Link
@@ -353,7 +353,7 @@ export function HomePage() {
             </Link>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-2">
+          <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {MACHINES_OVERVIEW.map((machine) => {
               const manifestMatch = manifest?.machines.find(
                 (m) => m.code.toUpperCase() === machine.code.toUpperCase()

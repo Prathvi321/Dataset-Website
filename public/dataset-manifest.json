@@ -1,72 +1,71 @@
 {
-  "generated_at": "2026-12-28T07:30:31.956725+00:00",
+  "generated_at": "2026-12-28T12:59:28.159398+00:00",
   "summary": {
-    "machines": 4,
-    "total_files": 668,
-    "total_size": 263127431,
+    "machines": 6,
+    "total_files": 1058,
+    "total_size": 347066957,
     "formats": {
       ".png": {
-        "count": 179,
-        "size": 116165930
+        "count": 290,
+        "size": 170955272
       },
       ".step": {
-        "count": 159,
-        "size": 34349661
+        "count": 227,
+        "size": 46071797
       },
       ".json": {
-        "count": 111,
-        "size": 1591689
+        "count": 179,
+        "size": 2238385
       },
       ".glb": {
-        "count": 86,
-        "size": 69528916
+        "count": 102,
+        "size": 73852968
       },
       ".svg": {
-        "count": 51,
-        "size": 690160
+        "count": 102,
+        "size": 1031477
       },
       ".py": {
-        "count": 40,
-        "size": 136811
+        "count": 71,
+        "size": 230426
       },
       ".jsonl": {
-        "count": 23,
-        "size": 681678
+        "count": 36,
+        "size": 1129620
       },
       ".csv": {
-        "count": 13,
-        "size": 3216964
+        "count": 20,
+        "size": 5553669
       },
       ".md": {
-        "count": 5,
-        "size": 42545
-      },
-      "(no ext)": {
-        "count": 4,
-        "size": 76699
+        "count": 7,
+        "size": 60564
       },
       ".pdf": {
-        "count": 4,
-        "size": 23147379
+        "count": 7,
+        "size": 26229715
       },
-      ".npz": {
-        "count": 3,
-        "size": 11559245
+      "(no ext)": {
+        "count": 6,
+        "size": 119320
       },
       ".cpp": {
-        "count": 2,
-        "size": 1790
+        "count": 4,
+        "size": 3580
+      },
+      ".npz": {
+        "count": 4,
+        "size": 16413737
       },
       ".mp4": {
-        "count": 1,
-        "size": 1937704
+        "count": 2,
+        "size": 3176167
       },
       ".txt": {
         "count": 1,
         "size": 260
       }
-    },
-    "total_size_bytes": 247456619
+    }
   },
   "machines": [
     {
@@ -158,6 +157,67 @@
         "research/SC50/equations.json",
         "research/SC50/sources.json"
       ]
+    },
+    {
+      "id": "machine_005_toggle_clamp",
+      "code": "TC60",
+      "name": "Vertical hold-down toggle clamp",
+      "description": "Original synthetic CAD and mechanics dataset, machine 005, version 1.0. A 60 mm reach clamp has a red manual lever, two toggle plates, an adjustable spindle and a physical closed stop. All assets describe one nominal design except the separate analytical training exercise.",
+      "part_count": 17,
+      "total_parts": 30,
+      "glb_paths": [
+        "machines/machine_005_toggle_clamp/TC60-Cutaway.glb",
+        "machines/machine_005_toggle_clamp/TC60-Motion.glb",
+        "machines/machine_005_toggle_clamp/assembly_exploded.glb",
+        "machines/machine_005_toggle_clamp/assembly_full.glb",
+        "machines/machine_005_toggle_clamp/section_000.glb",
+        "machines/machine_005_toggle_clamp/section_004.glb",
+        "machines/machine_005_toggle_clamp/section_010.glb",
+        "machines/machine_005_toggle_clamp/section_020.glb",
+        "machines/machine_005_toggle_clamp/section_035.glb",
+        "machines/machine_005_toggle_clamp/section_050.glb",
+        "machines/machine_005_toggle_clamp/section_065.glb",
+        "machines/machine_005_toggle_clamp/section_075.glb"
+      ],
+      "animated_glb_paths": [
+        "machines/machine_005_toggle_clamp/TC60-Cutaway.glb",
+        "machines/machine_005_toggle_clamp/TC60-Motion.glb",
+        "machines/machine_005_toggle_clamp/assembly_exploded.glb",
+        "machines/machine_005_toggle_clamp/section_000.glb",
+        "machines/machine_005_toggle_clamp/section_004.glb",
+        "machines/machine_005_toggle_clamp/section_010.glb",
+        "machines/machine_005_toggle_clamp/section_020.glb",
+        "machines/machine_005_toggle_clamp/section_035.glb",
+        "machines/machine_005_toggle_clamp/section_050.glb",
+        "machines/machine_005_toggle_clamp/section_065.glb",
+        "machines/machine_005_toggle_clamp/section_075.glb"
+      ],
+      "research_files": [
+        "research/TC60/TC60-Part-Sheets.pdf",
+        "research/TC60/TC60-Preview.mp4",
+        "research/TC60/TC60-Research.pdf",
+        "research/TC60/clearances.csv",
+        "research/TC60/equations.json",
+        "research/TC60/sources.json"
+      ]
+    },
+    {
+      "id": "machine_006_hand_drill",
+      "code": "HD48",
+      "name": "Manual hand drill",
+      "description": "Open `machines/machine_006_hand_drill/HD48-Motion.glb` and play the animation. For the numbered component map, open page 2 of `research/HD48-Research.pdf`. Pages 3\u20137 give the geometry, equations, assumptions and inspection points. The last two pages describe validation and the sources.",
+      "part_count": 19,
+      "total_parts": 20,
+      "glb_paths": [
+        "machines/machine_006_hand_drill/HD48-Motion.glb"
+      ],
+      "animated_glb_paths": [
+        "machines/machine_006_hand_drill/HD48-Motion.glb"
+      ],
+      "research_files": [
+        "research/HD48/HD48-Research.pdf",
+        "research/HD48/sources.json"
+      ]
     }
   ],
   "tree": [
@@ -165,7 +225,7 @@
       "path": "machines",
       "name": "machines",
       "type": "directory",
-      "size": 131774444,
+      "size": 164211260,
       "ext": "",
       "children": [
         {
@@ -983,7 +1043,7 @@
           "path": "machines/machine_003_geneva_drive",
           "name": "machine_003_geneva_drive",
           "type": "directory",
-          "size": 24624471,
+          "size": 19800783,
           "ext": "",
           "children": [
             {
@@ -1532,7 +1592,7 @@
           "path": "machines/machine_004_piston_crank",
           "name": "machine_004_piston_crank",
           "type": "directory",
-          "size": 41795654,
+          "size": 30948530,
           "ext": "",
           "children": [
             {
@@ -2237,6 +2297,1074 @@
               "ext": ".csv"
             }
           ]
+        },
+        {
+          "path": "machines/machine_005_toggle_clamp",
+          "name": "machine_005_toggle_clamp",
+          "type": "directory",
+          "size": 35035133,
+          "ext": "",
+          "children": [
+            {
+              "path": "machines/machine_005_toggle_clamp/depth",
+              "name": "depth",
+              "type": "directory",
+              "size": 591663,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/assembled_iso.png",
+                  "name": "assembled_iso.png",
+                  "type": "file",
+                  "size": 85406,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/end.png",
+                  "name": "end.png",
+                  "type": "file",
+                  "size": 14107,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/exploded_view.png",
+                  "name": "exploded_view.png",
+                  "type": "file",
+                  "size": 73658,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/front.png",
+                  "name": "front.png",
+                  "type": "file",
+                  "size": 11420,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/rear.png",
+                  "name": "rear.png",
+                  "type": "file",
+                  "size": 84625,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/section_000.png",
+                  "name": "section_000.png",
+                  "type": "file",
+                  "size": 8930,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/section_004.png",
+                  "name": "section_004.png",
+                  "type": "file",
+                  "size": 13192,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/section_010.png",
+                  "name": "section_010.png",
+                  "type": "file",
+                  "size": 15745,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/section_020.png",
+                  "name": "section_020.png",
+                  "type": "file",
+                  "size": 15736,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/section_035.png",
+                  "name": "section_035.png",
+                  "type": "file",
+                  "size": 15801,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/section_050.png",
+                  "name": "section_050.png",
+                  "type": "file",
+                  "size": 19078,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/section_065.png",
+                  "name": "section_065.png",
+                  "type": "file",
+                  "size": 18097,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/section_075.png",
+                  "name": "section_075.png",
+                  "type": "file",
+                  "size": 14593,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/section_iso.png",
+                  "name": "section_iso.png",
+                  "type": "file",
+                  "size": 86297,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/top.png",
+                  "name": "top.png",
+                  "type": "file",
+                  "size": 13236,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/depth/underside.png",
+                  "name": "underside.png",
+                  "type": "file",
+                  "size": 101742,
+                  "ext": ".png"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/masks",
+              "name": "masks",
+              "type": "directory",
+              "size": 86229,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/assembled_iso.png",
+                  "name": "assembled_iso.png",
+                  "type": "file",
+                  "size": 6582,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/end.png",
+                  "name": "end.png",
+                  "type": "file",
+                  "size": 3287,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/exploded_view.png",
+                  "name": "exploded_view.png",
+                  "type": "file",
+                  "size": 6463,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/front.png",
+                  "name": "front.png",
+                  "type": "file",
+                  "size": 5249,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/rear.png",
+                  "name": "rear.png",
+                  "type": "file",
+                  "size": 6284,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/section_000.png",
+                  "name": "section_000.png",
+                  "type": "file",
+                  "size": 4432,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/section_004.png",
+                  "name": "section_004.png",
+                  "type": "file",
+                  "size": 4528,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/section_010.png",
+                  "name": "section_010.png",
+                  "type": "file",
+                  "size": 4759,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/section_020.png",
+                  "name": "section_020.png",
+                  "type": "file",
+                  "size": 5057,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/section_035.png",
+                  "name": "section_035.png",
+                  "type": "file",
+                  "size": 5451,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/section_050.png",
+                  "name": "section_050.png",
+                  "type": "file",
+                  "size": 5759,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/section_065.png",
+                  "name": "section_065.png",
+                  "type": "file",
+                  "size": 5662,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/section_075.png",
+                  "name": "section_075.png",
+                  "type": "file",
+                  "size": 5337,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/section_iso.png",
+                  "name": "section_iso.png",
+                  "type": "file",
+                  "size": 6789,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/top.png",
+                  "name": "top.png",
+                  "type": "file",
+                  "size": 3882,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/masks/underside.png",
+                  "name": "underside.png",
+                  "type": "file",
+                  "size": 6708,
+                  "ext": ".png"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/parts_in_place",
+              "name": "parts_in_place",
+              "type": "directory",
+              "size": 789962,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p01_clevis_base_01.step",
+                  "name": "p01_clevis_base_01.step",
+                  "type": "file",
+                  "size": 114099,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p02_pivot_bush_01.step",
+                  "name": "p02_pivot_bush_01.step",
+                  "type": "file",
+                  "size": 9262,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p02_pivot_bush_02.step",
+                  "name": "p02_pivot_bush_02.step",
+                  "type": "file",
+                  "size": 9336,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p03_pivot_spacer_01.step",
+                  "name": "p03_pivot_spacer_01.step",
+                  "type": "file",
+                  "size": 9282,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p03_pivot_spacer_02.step",
+                  "name": "p03_pivot_spacer_02.step",
+                  "type": "file",
+                  "size": 9264,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p03_pivot_spacer_03.step",
+                  "name": "p03_pivot_spacer_03.step",
+                  "type": "file",
+                  "size": 9358,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p03_pivot_spacer_04.step",
+                  "name": "p03_pivot_spacer_04.step",
+                  "type": "file",
+                  "size": 9340,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p04_handle_lever_01.step",
+                  "name": "p04_handle_lever_01.step",
+                  "type": "file",
+                  "size": 55707,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p05_handle_grip_01.step",
+                  "name": "p05_handle_grip_01.step",
+                  "type": "file",
+                  "size": 134059,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p06_clamp_arm_01.step",
+                  "name": "p06_clamp_arm_01.step",
+                  "type": "file",
+                  "size": 41842,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p07_toggle_link_01.step",
+                  "name": "p07_toggle_link_01.step",
+                  "type": "file",
+                  "size": 25349,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p07_toggle_link_02.step",
+                  "name": "p07_toggle_link_02.step",
+                  "type": "file",
+                  "size": 25311,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p08_anchor_pin_01.step",
+                  "name": "p08_anchor_pin_01.step",
+                  "type": "file",
+                  "size": 13356,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p08_anchor_pin_02.step",
+                  "name": "p08_anchor_pin_02.step",
+                  "type": "file",
+                  "size": 13465,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p09_knee_pin_01.step",
+                  "name": "p09_knee_pin_01.step",
+                  "type": "file",
+                  "size": 13876,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p09_knee_pin_02.step",
+                  "name": "p09_knee_pin_02.step",
+                  "type": "file",
+                  "size": 13876,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p10_pin_retainer_01.step",
+                  "name": "p10_pin_retainer_01.step",
+                  "type": "file",
+                  "size": 31765,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p10_pin_retainer_02.step",
+                  "name": "p10_pin_retainer_02.step",
+                  "type": "file",
+                  "size": 31835,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p10_pin_retainer_03.step",
+                  "name": "p10_pin_retainer_03.step",
+                  "type": "file",
+                  "size": 32575,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p10_pin_retainer_04.step",
+                  "name": "p10_pin_retainer_04.step",
+                  "type": "file",
+                  "size": 32558,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p11_link_bush_01.step",
+                  "name": "p11_link_bush_01.step",
+                  "type": "file",
+                  "size": 9580,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p11_link_bush_02.step",
+                  "name": "p11_link_bush_02.step",
+                  "type": "file",
+                  "size": 9580,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p12_pressure_spindle_01.step",
+                  "name": "p12_pressure_spindle_01.step",
+                  "type": "file",
+                  "size": 31296,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p13_contact_pad_01.step",
+                  "name": "p13_contact_pad_01.step",
+                  "type": "file",
+                  "size": 12027,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p14_adjuster_nut_01.step",
+                  "name": "p14_adjuster_nut_01.step",
+                  "type": "file",
+                  "size": 27250,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p14_adjuster_nut_02.step",
+                  "name": "p14_adjuster_nut_02.step",
+                  "type": "file",
+                  "size": 27250,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p15_spindle_washer_01.step",
+                  "name": "p15_spindle_washer_01.step",
+                  "type": "file",
+                  "size": 9352,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p15_spindle_washer_02.step",
+                  "name": "p15_spindle_washer_02.step",
+                  "type": "file",
+                  "size": 9348,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p16_stop_pin_01.step",
+                  "name": "p16_stop_pin_01.step",
+                  "type": "file",
+                  "size": 9486,
+                  "ext": ".step"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/parts_in_place/p17_stop_sleeve_01.step",
+                  "name": "p17_stop_sleeve_01.step",
+                  "type": "file",
+                  "size": 9278,
+                  "ext": ".step"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/renders",
+              "name": "renders",
+              "type": "directory",
+              "size": 15489547,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/assembled_iso.png",
+                  "name": "assembled_iso.png",
+                  "type": "file",
+                  "size": 1138653,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/end.png",
+                  "name": "end.png",
+                  "type": "file",
+                  "size": 955277,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/exploded_view.png",
+                  "name": "exploded_view.png",
+                  "type": "file",
+                  "size": 785173,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/front.png",
+                  "name": "front.png",
+                  "type": "file",
+                  "size": 1172648,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/rear.png",
+                  "name": "rear.png",
+                  "type": "file",
+                  "size": 1223609,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/section_000.png",
+                  "name": "section_000.png",
+                  "type": "file",
+                  "size": 874940,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/section_004.png",
+                  "name": "section_004.png",
+                  "type": "file",
+                  "size": 875075,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/section_010.png",
+                  "name": "section_010.png",
+                  "type": "file",
+                  "size": 875028,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/section_020.png",
+                  "name": "section_020.png",
+                  "type": "file",
+                  "size": 874832,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/section_035.png",
+                  "name": "section_035.png",
+                  "type": "file",
+                  "size": 867549,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/section_050.png",
+                  "name": "section_050.png",
+                  "type": "file",
+                  "size": 852835,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/section_065.png",
+                  "name": "section_065.png",
+                  "type": "file",
+                  "size": 832488,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/section_075.png",
+                  "name": "section_075.png",
+                  "type": "file",
+                  "size": 830279,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/section_iso.png",
+                  "name": "section_iso.png",
+                  "type": "file",
+                  "size": 1013623,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/top.png",
+                  "name": "top.png",
+                  "type": "file",
+                  "size": 976260,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_005_toggle_clamp/renders/underside.png",
+                  "name": "underside.png",
+                  "type": "file",
+                  "size": 1341278,
+                  "ext": ".png"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/assembly_exploded.glb",
+              "name": "assembly_exploded.glb",
+              "type": "file",
+              "size": 1332576,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/assembly_full.glb",
+              "name": "assembly_full.glb",
+              "type": "file",
+              "size": 1332884,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/assembly_full.step",
+              "name": "assembly_full.step",
+              "type": "file",
+              "size": 850124,
+              "ext": ".step"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/cameras.json",
+              "name": "cameras.json",
+              "type": "file",
+              "size": 31162,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/instances.jsonl",
+              "name": "instances.jsonl",
+              "type": "file",
+              "size": 12414,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/joints.json",
+              "name": "joints.json",
+              "type": "file",
+              "size": 1717,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/machine_metadata.json",
+              "name": "machine_metadata.json",
+              "type": "file",
+              "size": 31487,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/manifest.json",
+              "name": "manifest.json",
+              "type": "file",
+              "size": 2381,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/mass_properties.json",
+              "name": "mass_properties.json",
+              "type": "file",
+              "size": 9159,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/physics.json",
+              "name": "physics.json",
+              "type": "file",
+              "size": 2400,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/placements.json",
+              "name": "placements.json",
+              "type": "file",
+              "size": 13853,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/README.md",
+              "name": "README.md",
+              "type": "file",
+              "size": 12216,
+              "ext": ".md"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/reference_cycle_C23.csv",
+              "name": "reference_cycle_C23.csv",
+              "type": "file",
+              "size": 804331,
+              "ext": ".csv"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/scenarios.csv",
+              "name": "scenarios.csv",
+              "type": "file",
+              "size": 7466,
+              "ext": ".csv"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/section_000.glb",
+              "name": "section_000.glb",
+              "type": "file",
+              "size": 1279672,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/section_004.glb",
+              "name": "section_004.glb",
+              "type": "file",
+              "size": 1280744,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/section_010.glb",
+              "name": "section_010.glb",
+              "type": "file",
+              "size": 1280748,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/section_020.glb",
+              "name": "section_020.glb",
+              "type": "file",
+              "size": 1280720,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/section_035.glb",
+              "name": "section_035.glb",
+              "type": "file",
+              "size": 1280716,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/section_050.glb",
+              "name": "section_050.glb",
+              "type": "file",
+              "size": 1280708,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/section_065.glb",
+              "name": "section_065.glb",
+              "type": "file",
+              "size": 1280712,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/section_075.glb",
+              "name": "section_075.glb",
+              "type": "file",
+              "size": 1280700,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/section_display.step",
+              "name": "section_display.step",
+              "type": "file",
+              "size": 80863,
+              "ext": ".step"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/SHA256SUMS",
+              "name": "SHA256SUMS",
+              "type": "file",
+              "size": 30188,
+              "ext": "(no ext)"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/TC60-Cutaway.glb",
+              "name": "TC60-Cutaway.glb",
+              "type": "file",
+              "size": 1373404,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/TC60-Motion.glb",
+              "name": "TC60-Motion.glb",
+              "type": "file",
+              "size": 1426608,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_005_toggle_clamp/trajectories.csv",
+              "name": "trajectories.csv",
+              "type": "file",
+              "size": 477779,
+              "ext": ".csv"
+            }
+          ]
+        },
+        {
+          "path": "machines/machine_006_hand_drill",
+          "name": "machine_006_hand_drill",
+          "type": "directory",
+          "size": 13072495,
+          "ext": "",
+          "children": [
+            {
+              "path": "machines/machine_006_hand_drill/depth",
+              "name": "depth",
+              "type": "directory",
+              "size": 870485,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_006_hand_drill/depth/assembly.png",
+                  "name": "assembly.png",
+                  "type": "file",
+                  "size": 90476,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/depth/chuck_detail.png",
+                  "name": "chuck_detail.png",
+                  "type": "file",
+                  "size": 59143,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/depth/front.png",
+                  "name": "front.png",
+                  "type": "file",
+                  "size": 35041,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/depth/inventory.png",
+                  "name": "inventory.png",
+                  "type": "file",
+                  "size": 150050,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/depth/mesh_detail.png",
+                  "name": "mesh_detail.png",
+                  "type": "file",
+                  "size": 115187,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/depth/rear.png",
+                  "name": "rear.png",
+                  "type": "file",
+                  "size": 94414,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/depth/side.png",
+                  "name": "side.png",
+                  "type": "file",
+                  "size": 46259,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/depth/top.png",
+                  "name": "top.png",
+                  "type": "file",
+                  "size": 131444,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/depth/underside.png",
+                  "name": "underside.png",
+                  "type": "file",
+                  "size": 148471,
+                  "ext": ".png"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_006_hand_drill/masks",
+              "name": "masks",
+              "type": "directory",
+              "size": 50439,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_006_hand_drill/masks/assembly.png",
+                  "name": "assembly.png",
+                  "type": "file",
+                  "size": 5437,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/masks/chuck_detail.png",
+                  "name": "chuck_detail.png",
+                  "type": "file",
+                  "size": 3546,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/masks/front.png",
+                  "name": "front.png",
+                  "type": "file",
+                  "size": 4648,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/masks/inventory.png",
+                  "name": "inventory.png",
+                  "type": "file",
+                  "size": 7976,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/masks/mesh_detail.png",
+                  "name": "mesh_detail.png",
+                  "type": "file",
+                  "size": 6270,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/masks/rear.png",
+                  "name": "rear.png",
+                  "type": "file",
+                  "size": 5001,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/masks/side.png",
+                  "name": "side.png",
+                  "type": "file",
+                  "size": 3710,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/masks/top.png",
+                  "name": "top.png",
+                  "type": "file",
+                  "size": 6270,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/masks/underside.png",
+                  "name": "underside.png",
+                  "type": "file",
+                  "size": 7581,
+                  "ext": ".png"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_006_hand_drill/renders",
+              "name": "renders",
+              "type": "directory",
+              "size": 9160704,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_006_hand_drill/renders/assembly.png",
+                  "name": "assembly.png",
+                  "type": "file",
+                  "size": 812686,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/renders/chuck_detail.png",
+                  "name": "chuck_detail.png",
+                  "type": "file",
+                  "size": 857148,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/renders/front.png",
+                  "name": "front.png",
+                  "type": "file",
+                  "size": 809901,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/renders/inventory.png",
+                  "name": "inventory.png",
+                  "type": "file",
+                  "size": 1013800,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/renders/mesh_detail.png",
+                  "name": "mesh_detail.png",
+                  "type": "file",
+                  "size": 1773728,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/renders/rear.png",
+                  "name": "rear.png",
+                  "type": "file",
+                  "size": 845199,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/renders/side.png",
+                  "name": "side.png",
+                  "type": "file",
+                  "size": 838000,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/renders/top.png",
+                  "name": "top.png",
+                  "type": "file",
+                  "size": 1088782,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_006_hand_drill/renders/underside.png",
+                  "name": "underside.png",
+                  "type": "file",
+                  "size": 1121460,
+                  "ext": ".png"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_006_hand_drill/cameras.json",
+              "name": "cameras.json",
+              "type": "file",
+              "size": 8265,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_006_hand_drill/HD48-Motion.glb",
+              "name": "HD48-Motion.glb",
+              "type": "file",
+              "size": 2947592,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_006_hand_drill/instances.jsonl",
+              "name": "instances.jsonl",
+              "type": "file",
+              "size": 2903,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "machines/machine_006_hand_drill/machine_metadata.json",
+              "name": "machine_metadata.json",
+              "type": "file",
+              "size": 1095,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_006_hand_drill/manifest.json",
+              "name": "manifest.json",
+              "type": "file",
+              "size": 917,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_006_hand_drill/physics.json",
+              "name": "physics.json",
+              "type": "file",
+              "size": 1260,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_006_hand_drill/README.md",
+              "name": "README.md",
+              "type": "file",
+              "size": 5327,
+              "ext": ".md"
+            },
+            {
+              "path": "machines/machine_006_hand_drill/scenarios.csv",
+              "name": "scenarios.csv",
+              "type": "file",
+              "size": 11075,
+              "ext": ".csv"
+            },
+            {
+              "path": "machines/machine_006_hand_drill/SHA256SUMS",
+              "name": "SHA256SUMS",
+              "type": "file",
+              "size": 12433,
+              "ext": "(no ext)"
+            }
+          ]
         }
       ]
     },
@@ -2244,7 +3372,7 @@
       "path": "parts_library",
       "name": "parts_library",
       "type": "directory",
-      "size": 90883302,
+      "size": 131160658,
       "ext": "",
       "children": [
         {
@@ -3802,6 +4930,576 @@
           ]
         },
         {
+          "path": "parts_library/hd48_p01_frame",
+          "name": "hd48_p01_frame",
+          "type": "directory",
+          "size": 571385,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p01_frame/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 390953,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p01_frame/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 179160,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p01_frame/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1272,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p02_palm_handle",
+          "name": "hd48_p02_palm_handle",
+          "type": "directory",
+          "size": 481441,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p02_palm_handle/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 437181,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p02_palm_handle/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 43245,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p02_palm_handle/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1015,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p03_ferrule",
+          "name": "hd48_p03_ferrule",
+          "type": "directory",
+          "size": 625236,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p03_ferrule/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 600690,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p03_ferrule/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 23609,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p03_ferrule/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 937,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p04_side_handle",
+          "name": "hd48_p04_side_handle",
+          "type": "directory",
+          "size": 577119,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p04_side_handle/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 539903,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p04_side_handle/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 36223,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p04_side_handle/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 993,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p05_wheel_axle",
+          "name": "hd48_p05_wheel_axle",
+          "type": "directory",
+          "size": 344727,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p05_wheel_axle/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 326387,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p05_wheel_axle/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 17296,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p05_wheel_axle/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1044,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p06_wheel_bush",
+          "name": "hd48_p06_wheel_bush",
+          "type": "directory",
+          "size": 527838,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p06_wheel_bush/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 517559,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p06_wheel_bush/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9367,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p06_wheel_bush/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 912,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p07_bevel_wheel",
+          "name": "hd48_p07_bevel_wheel",
+          "type": "directory",
+          "size": 6447220,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p07_bevel_wheel/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 661282,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p07_bevel_wheel/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 5784793,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p07_bevel_wheel/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1145,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p08_crank_arm",
+          "name": "hd48_p08_crank_arm",
+          "type": "directory",
+          "size": 347461,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p08_crank_arm/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 305889,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p08_crank_arm/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 40479,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p08_crank_arm/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1093,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p09_axle_cap",
+          "name": "hd48_p09_axle_cap",
+          "type": "directory",
+          "size": 605017,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p09_axle_cap/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 571990,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p09_axle_cap/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 32021,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p09_axle_cap/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1006,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p10_crank_stud",
+          "name": "hd48_p10_crank_stud",
+          "type": "directory",
+          "size": 354564,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p10_crank_stud/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 313712,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p10_crank_stud/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 39793,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p10_crank_stud/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1059,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p11_crank_grip",
+          "name": "hd48_p11_crank_grip",
+          "type": "directory",
+          "size": 584889,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p11_crank_grip/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 544715,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p11_crank_grip/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 39170,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p11_crank_grip/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1004,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p12_spindle",
+          "name": "hd48_p12_spindle",
+          "type": "directory",
+          "size": 326196,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p12_spindle/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 307764,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p12_spindle/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 17386,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p12_spindle/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1046,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p13_spindle_bush",
+          "name": "hd48_p13_spindle_bush",
+          "type": "directory",
+          "size": 609207,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p13_spindle_bush/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 598929,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p13_spindle_bush/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9338,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p13_spindle_bush/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 940,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p14_pinion",
+          "name": "hd48_p14_pinion",
+          "type": "directory",
+          "size": 2517564,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p14_pinion/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 581870,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p14_pinion/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 1934639,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p14_pinion/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1055,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p15_spindle_cap",
+          "name": "hd48_p15_spindle_cap",
+          "type": "directory",
+          "size": 509115,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p15_spindle_cap/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 476915,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p15_spindle_cap/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 31224,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p15_spindle_cap/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 976,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p16_chuck_body",
+          "name": "hd48_p16_chuck_body",
+          "type": "directory",
+          "size": 494124,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p16_chuck_body/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 459068,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p16_chuck_body/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 34012,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p16_chuck_body/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1044,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p17_split_collet",
+          "name": "hd48_p17_split_collet",
+          "type": "directory",
+          "size": 613133,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p17_split_collet/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 521536,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p17_split_collet/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 90508,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p17_split_collet/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1089,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p18_chuck_sleeve",
+          "name": "hd48_p18_chuck_sleeve",
+          "type": "directory",
+          "size": 1532042,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p18_chuck_sleeve/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 594040,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p18_chuck_sleeve/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 936946,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p18_chuck_sleeve/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1056,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/hd48_p19_twist_bit",
+          "name": "hd48_p19_twist_bit",
+          "type": "directory",
+          "size": 408937,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/hd48_p19_twist_bit/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 267488,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/hd48_p19_twist_bit/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 140346,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/hd48_p19_twist_bit/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1103,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
           "path": "parts_library/sc50_p01_bearing_frame",
           "name": "sc50_p01_bearing_frame",
           "type": "directory",
@@ -4786,6 +6484,992 @@
               "ext": ".svg"
             }
           ]
+        },
+        {
+          "path": "parts_library/tc60_p01_clevis_base",
+          "name": "tc60_p01_clevis_base",
+          "type": "directory",
+          "size": 1777233,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p01_clevis_base/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 24392,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p01_clevis_base/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1403384,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p01_clevis_base/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 183640,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p01_clevis_base/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 114139,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p01_clevis_base/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2498,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p01_clevis_base/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 22588,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p01_clevis_base/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 26592,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p02_pivot_bush",
+          "name": "tc60_p02_pivot_bush",
+          "type": "directory",
+          "size": 1554360,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p02_pivot_bush/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 4322,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p02_pivot_bush/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1500268,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p02_pivot_bush/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 31576,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p02_pivot_bush/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9322,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p02_pivot_bush/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2124,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p02_pivot_bush/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 2824,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p02_pivot_bush/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 3924,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p03_pivot_spacer",
+          "name": "tc60_p03_pivot_spacer",
+          "type": "directory",
+          "size": 1385692,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p03_pivot_spacer/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 4527,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p03_pivot_spacer/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1331239,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p03_pivot_spacer/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 31620,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p03_pivot_spacer/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9342,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p03_pivot_spacer/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2130,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p03_pivot_spacer/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 2867,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p03_pivot_spacer/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 3967,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p04_handle_lever",
+          "name": "tc60_p04_handle_lever",
+          "type": "directory",
+          "size": 965349,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p04_handle_lever/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 8276,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p04_handle_lever/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 839501,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p04_handle_lever/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 43512,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p04_handle_lever/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 56555,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p04_handle_lever/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2394,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p04_handle_lever/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 6787,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p04_handle_lever/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 8324,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p05_handle_grip",
+          "name": "tc60_p05_handle_grip",
+          "type": "directory",
+          "size": 1711957,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p05_handle_grip/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 14222,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p05_handle_grip/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1149291,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p05_handle_grip/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 378188,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p05_handle_grip/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 137421,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p05_handle_grip/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2372,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p05_handle_grip/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 14424,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p05_handle_grip/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 16039,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p06_clamp_arm",
+          "name": "tc60_p06_clamp_arm",
+          "type": "directory",
+          "size": 1233202,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p06_clamp_arm/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 11163,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p06_clamp_arm/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1082346,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p06_clamp_arm/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 73316,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p06_clamp_arm/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 42295,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p06_clamp_arm/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2354,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p06_clamp_arm/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 9555,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p06_clamp_arm/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 12173,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p07_toggle_link",
+          "name": "tc60_p07_toggle_link",
+          "type": "directory",
+          "size": 1167409,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p07_toggle_link/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 6700,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p07_toggle_link/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1073958,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p07_toggle_link/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 46888,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p07_toggle_link/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 25239,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p07_toggle_link/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2139,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p07_toggle_link/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 5666,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p07_toggle_link/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 6819,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p08_anchor_pin",
+          "name": "tc60_p08_anchor_pin",
+          "type": "directory",
+          "size": 955891,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p08_anchor_pin/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 5722,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p08_anchor_pin/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 877556,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p08_anchor_pin/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 46708,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p08_anchor_pin/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 13443,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p08_anchor_pin/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2177,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p08_anchor_pin/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 4272,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p08_anchor_pin/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 6013,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p09_knee_pin",
+          "name": "tc60_p09_knee_pin",
+          "type": "directory",
+          "size": 1054128,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p09_knee_pin/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 5341,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p09_knee_pin/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 976502,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p09_knee_pin/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 46696,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p09_knee_pin/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 13453,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p09_knee_pin/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2164,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p09_knee_pin/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 4138,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p09_knee_pin/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 5834,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p10_pin_retainer",
+          "name": "tc60_p10_pin_retainer",
+          "type": "directory",
+          "size": 1529276,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p10_pin_retainer/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 4435,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p10_pin_retainer/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1450325,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p10_pin_retainer/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 31856,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p10_pin_retainer/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 31941,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p10_pin_retainer/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2189,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p10_pin_retainer/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 3550,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p10_pin_retainer/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 4980,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p11_link_bush",
+          "name": "tc60_p11_link_bush",
+          "type": "directory",
+          "size": 1453064,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p11_link_bush/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 3938,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p11_link_bush/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1399379,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p11_link_bush/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 31576,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p11_link_bush/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9324,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p11_link_bush/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2101,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p11_link_bush/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 2823,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p11_link_bush/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 3923,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p12_pressure_spindle",
+          "name": "tc60_p12_pressure_spindle",
+          "type": "directory",
+          "size": 884078,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p12_pressure_spindle/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 3965,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p12_pressure_spindle/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 804353,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p12_pressure_spindle/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 31884,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p12_pressure_spindle/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 31330,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p12_pressure_spindle/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2338,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p12_pressure_spindle/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 4876,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p12_pressure_spindle/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 5332,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p13_contact_pad",
+          "name": "tc60_p13_contact_pad",
+          "type": "directory",
+          "size": 1580650,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p13_contact_pad/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 3438,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p13_contact_pad/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1304292,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p13_contact_pad/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 248084,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p13_contact_pad/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 12083,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p13_contact_pad/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2183,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p13_contact_pad/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 4871,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p13_contact_pad/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 5699,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p14_adjuster_nut",
+          "name": "tc60_p14_adjuster_nut",
+          "type": "directory",
+          "size": 1440549,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p14_adjuster_nut/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 2636,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p14_adjuster_nut/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1385783,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p14_adjuster_nut/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 16744,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p14_adjuster_nut/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 27511,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p14_adjuster_nut/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2078,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p14_adjuster_nut/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 2927,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p14_adjuster_nut/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 2870,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p15_spindle_washer",
+          "name": "tc60_p15_spindle_washer",
+          "type": "directory",
+          "size": 940208,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p15_spindle_washer/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 2826,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p15_spindle_washer/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 885612,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p15_spindle_washer/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 31632,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p15_spindle_washer/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9338,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p15_spindle_washer/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2104,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p15_spindle_washer/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 3928,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p15_spindle_washer/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 4768,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p16_stop_pin",
+          "name": "tc60_p16_stop_pin",
+          "type": "directory",
+          "size": 906865,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p16_stop_pin/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 4114,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p16_stop_pin/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 852425,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p16_stop_pin/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 31544,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p16_stop_pin/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9558,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p16_stop_pin/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2179,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p16_stop_pin/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 2982,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p16_stop_pin/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 4063,
+              "ext": ".svg"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/tc60_p17_stop_sleeve",
+          "name": "tc60_p17_stop_sleeve",
+          "type": "directory",
+          "size": 1260230,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/tc60_p17_stop_sleeve/front.svg",
+              "name": "front.svg",
+              "type": "file",
+              "size": 3940,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p17_stop_sleeve/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1206190,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/tc60_p17_stop_sleeve/model.glb",
+              "name": "model.glb",
+              "type": "file",
+              "size": 31616,
+              "ext": ".glb"
+            },
+            {
+              "path": "parts_library/tc60_p17_stop_sleeve/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9338,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/tc60_p17_stop_sleeve/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 2184,
+              "ext": ".json"
+            },
+            {
+              "path": "parts_library/tc60_p17_stop_sleeve/right.svg",
+              "name": "right.svg",
+              "type": "file",
+              "size": 2901,
+              "ext": ".svg"
+            },
+            {
+              "path": "parts_library/tc60_p17_stop_sleeve/top.svg",
+              "name": "top.svg",
+              "type": "file",
+              "size": 4061,
+              "ext": ".svg"
+            }
+          ]
         }
       ]
     },
@@ -4793,7 +7477,7 @@
       "path": "research",
       "name": "research",
       "type": "directory",
-      "size": 25117854,
+      "size": 29455029,
       "ext": "",
       "children": [
         {
@@ -4864,6 +7548,29 @@
           ]
         },
         {
+          "path": "research/HD48",
+          "name": "HD48",
+          "type": "directory",
+          "size": 593008,
+          "ext": "",
+          "children": [
+            {
+              "path": "research/HD48/HD48-Research.pdf",
+              "name": "HD48-Research.pdf",
+              "type": "file",
+              "size": 588457,
+              "ext": ".pdf"
+            },
+            {
+              "path": "research/HD48/sources.json",
+              "name": "sources.json",
+              "type": "file",
+              "size": 4551,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
           "path": "research/SC50",
           "name": "SC50",
           "type": "directory",
@@ -4913,6 +7620,57 @@
               "ext": ".json"
             }
           ]
+        },
+        {
+          "path": "research/TC60",
+          "name": "TC60",
+          "type": "directory",
+          "size": 3744167,
+          "ext": "",
+          "children": [
+            {
+              "path": "research/TC60/clearances.csv",
+              "name": "clearances.csv",
+              "type": "file",
+              "size": 2754,
+              "ext": ".csv"
+            },
+            {
+              "path": "research/TC60/equations.json",
+              "name": "equations.json",
+              "type": "file",
+              "size": 3765,
+              "ext": ".json"
+            },
+            {
+              "path": "research/TC60/sources.json",
+              "name": "sources.json",
+              "type": "file",
+              "size": 5306,
+              "ext": ".json"
+            },
+            {
+              "path": "research/TC60/TC60-Part-Sheets.pdf",
+              "name": "TC60-Part-Sheets.pdf",
+              "type": "file",
+              "size": 1250361,
+              "ext": ".pdf"
+            },
+            {
+              "path": "research/TC60/TC60-Preview.mp4",
+              "name": "TC60-Preview.mp4",
+              "type": "file",
+              "size": 1238463,
+              "ext": ".mp4"
+            },
+            {
+              "path": "research/TC60/TC60-Research.pdf",
+              "name": "TC60-Research.pdf",
+              "type": "file",
+              "size": 1243518,
+              "ext": ".pdf"
+            }
+          ]
         }
       ]
     },
@@ -4920,7 +7678,7 @@
       "path": "tools",
       "name": "tools",
       "type": "directory",
-      "size": 138601,
+      "size": 234006,
       "ext": "",
       "children": [
         {
@@ -5128,6 +7886,122 @@
           ]
         },
         {
+          "path": "tools/HD48",
+          "name": "HD48",
+          "type": "directory",
+          "size": 40562,
+          "ext": "",
+          "children": [
+            {
+              "path": "tools/HD48/vision",
+              "name": "vision",
+              "type": "directory",
+              "size": 8392,
+              "ext": "",
+              "children": [
+                {
+                  "path": "tools/HD48/vision/labels.py",
+                  "name": "labels.py",
+                  "type": "file",
+                  "size": 2087,
+                  "ext": ".py"
+                },
+                {
+                  "path": "tools/HD48/vision/mask.cpp",
+                  "name": "mask.cpp",
+                  "type": "file",
+                  "size": 895,
+                  "ext": ".cpp"
+                },
+                {
+                  "path": "tools/HD48/vision/render.py",
+                  "name": "render.py",
+                  "type": "file",
+                  "size": 5410,
+                  "ext": ".py"
+                }
+              ]
+            },
+            {
+              "path": "tools/HD48/bevel.py",
+              "name": "bevel.py",
+              "type": "file",
+              "size": 1673,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/HD48/build_cad.py",
+              "name": "build_cad.py",
+              "type": "file",
+              "size": 5546,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/HD48/export_cad.py",
+              "name": "export_cad.py",
+              "type": "file",
+              "size": 1349,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/HD48/export_glb.py",
+              "name": "export_glb.py",
+              "type": "file",
+              "size": 5272,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/HD48/kinematics.py",
+              "name": "kinematics.py",
+              "type": "file",
+              "size": 475,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/HD48/load_training.py",
+              "name": "load_training.py",
+              "type": "file",
+              "size": 2761,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/HD48/physics.py",
+              "name": "physics.py",
+              "type": "file",
+              "size": 3887,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/HD48/triangulate.py",
+              "name": "triangulate.py",
+              "type": "file",
+              "size": 942,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/HD48/verify_geometry.py",
+              "name": "verify_geometry.py",
+              "type": "file",
+              "size": 4307,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/HD48/verify_motion.py",
+              "name": "verify_motion.py",
+              "type": "file",
+              "size": 3256,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/HD48/verify_step.py",
+              "name": "verify_step.py",
+              "type": "file",
+              "size": 2702,
+              "ext": ".py"
+            }
+          ]
+        },
+        {
           "path": "tools/SC50",
           "name": "SC50",
           "type": "directory",
@@ -5270,6 +8144,157 @@
               "ext": ".py"
             }
           ]
+        },
+        {
+          "path": "tools/TC60",
+          "name": "TC60",
+          "type": "directory",
+          "size": 54843,
+          "ext": "",
+          "children": [
+            {
+              "path": "tools/TC60/vision",
+              "name": "vision",
+              "type": "directory",
+              "size": 12408,
+              "ext": "",
+              "children": [
+                {
+                  "path": "tools/TC60/vision/coco.py",
+                  "name": "coco.py",
+                  "type": "file",
+                  "size": 2240,
+                  "ext": ".py"
+                },
+                {
+                  "path": "tools/TC60/vision/config.py",
+                  "name": "config.py",
+                  "type": "file",
+                  "size": 916,
+                  "ext": ".py"
+                },
+                {
+                  "path": "tools/TC60/vision/labels.py",
+                  "name": "labels.py",
+                  "type": "file",
+                  "size": 2638,
+                  "ext": ".py"
+                },
+                {
+                  "path": "tools/TC60/vision/mask.cpp",
+                  "name": "mask.cpp",
+                  "type": "file",
+                  "size": 895,
+                  "ext": ".cpp"
+                },
+                {
+                  "path": "tools/TC60/vision/render.py",
+                  "name": "render.py",
+                  "type": "file",
+                  "size": 5719,
+                  "ext": ".py"
+                }
+              ]
+            },
+            {
+              "path": "tools/TC60/build_cad.py",
+              "name": "build_cad.py",
+              "type": "file",
+              "size": 5685,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/design_sweep.py",
+              "name": "design_sweep.py",
+              "type": "file",
+              "size": 1232,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/export_glb.py",
+              "name": "export_glb.py",
+              "type": "file",
+              "size": 7802,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/kinematics.py",
+              "name": "kinematics.py",
+              "type": "file",
+              "size": 1175,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/load_training.py",
+              "name": "load_training.py",
+              "type": "file",
+              "size": 1194,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/physics.py",
+              "name": "physics.py",
+              "type": "file",
+              "size": 5778,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/project_parts.py",
+              "name": "project_parts.py",
+              "type": "file",
+              "size": 1980,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/surfaces.py",
+              "name": "surfaces.py",
+              "type": "file",
+              "size": 1761,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/verify_animation.py",
+              "name": "verify_animation.py",
+              "type": "file",
+              "size": 1751,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/verify_geometry.py",
+              "name": "verify_geometry.py",
+              "type": "file",
+              "size": 5093,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/verify_labels.py",
+              "name": "verify_labels.py",
+              "type": "file",
+              "size": 3225,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/verify_limit.py",
+              "name": "verify_limit.py",
+              "type": "file",
+              "size": 502,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/verify_motion.py",
+              "name": "verify_motion.py",
+              "type": "file",
+              "size": 2484,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/TC60/verify_step.py",
+              "name": "verify_step.py",
+              "type": "file",
+              "size": 2773,
+              "ext": ".py"
+            }
+          ]
         }
       ]
     },
@@ -5277,7 +8302,7 @@
       "path": "training",
       "name": "training",
       "type": "directory",
-      "size": 14594134,
+      "size": 21013472,
       "ext": "",
       "children": [
         {
@@ -5397,6 +8422,36 @@
           ]
         },
         {
+          "path": "training/HD48",
+          "name": "HD48",
+          "type": "directory",
+          "size": 29999,
+          "ext": "",
+          "children": [
+            {
+              "path": "training/HD48/assembly_sequence.jsonl",
+              "name": "assembly_sequence.jsonl",
+              "type": "file",
+              "size": 1259,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/HD48/questions.jsonl",
+              "name": "questions.jsonl",
+              "type": "file",
+              "size": 24330,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/HD48/relationships.jsonl",
+              "name": "relationships.jsonl",
+              "type": "file",
+              "size": 4410,
+              "ext": ".jsonl"
+            }
+          ]
+        },
+        {
           "path": "training/SC50",
           "name": "SC50",
           "type": "directory",
@@ -5481,6 +8536,92 @@
               "ext": ".jsonl"
             }
           ]
+        },
+        {
+          "path": "training/TC60",
+          "name": "TC60",
+          "type": "directory",
+          "size": 6389339,
+          "ext": "",
+          "children": [
+            {
+              "path": "training/TC60/assembly_sequence.jsonl",
+              "name": "assembly_sequence.jsonl",
+              "type": "file",
+              "size": 3178,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/TC60/coco_instances.json",
+              "name": "coco_instances.json",
+              "type": "file",
+              "size": 391811,
+              "ext": ".json"
+            },
+            {
+              "path": "training/TC60/fault_hypotheses.jsonl",
+              "name": "fault_hypotheses.jsonl",
+              "type": "file",
+              "size": 3872,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/TC60/linkage_variants.csv",
+              "name": "linkage_variants.csv",
+              "type": "file",
+              "size": 753144,
+              "ext": ".csv"
+            },
+            {
+              "path": "training/TC60/messages.jsonl",
+              "name": "messages.jsonl",
+              "type": "file",
+              "size": 17148,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/TC60/part_retrieval.jsonl",
+              "name": "part_retrieval.jsonl",
+              "type": "file",
+              "size": 11413,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/TC60/pose_targets.jsonl",
+              "name": "pose_targets.jsonl",
+              "type": "file",
+              "size": 213727,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/TC60/questions.jsonl",
+              "name": "questions.jsonl",
+              "type": "file",
+              "size": 55565,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/TC60/relationships.jsonl",
+              "name": "relationships.jsonl",
+              "type": "file",
+              "size": 8899,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/TC60/surface_pairs.npz",
+              "name": "surface_pairs.npz",
+              "type": "file",
+              "size": 4854492,
+              "ext": ".npz"
+            },
+            {
+              "path": "training/TC60/visibility.jsonl",
+              "name": "visibility.jsonl",
+              "type": "file",
+              "size": 76090,
+              "ext": ".jsonl"
+            }
+          ]
         }
       ]
     },
@@ -5488,7 +8629,7 @@
       "path": "validation",
       "name": "validation",
       "type": "directory",
-      "size": 570532,
+      "size": 923140,
       "ext": "",
       "children": [
         {
@@ -5631,6 +8772,57 @@
           ]
         },
         {
+          "path": "validation/HD48",
+          "name": "HD48",
+          "type": "directory",
+          "size": 26424,
+          "ext": "",
+          "children": [
+            {
+              "path": "validation/HD48/geometry.json",
+              "name": "geometry.json",
+              "type": "file",
+              "size": 12243,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/HD48/interference.json",
+              "name": "interference.json",
+              "type": "file",
+              "size": 359,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/HD48/motion.json",
+              "name": "motion.json",
+              "type": "file",
+              "size": 1208,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/HD48/physics_checks.json",
+              "name": "physics_checks.json",
+              "type": "file",
+              "size": 278,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/HD48/solid_properties.json",
+              "name": "solid_properties.json",
+              "type": "file",
+              "size": 11488,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/HD48/vision.json",
+              "name": "vision.json",
+              "type": "file",
+              "size": 848,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
           "path": "validation/SC50",
           "name": "SC50",
           "type": "directory",
@@ -5708,6 +8900,99 @@
               "ext": ".json"
             }
           ]
+        },
+        {
+          "path": "validation/TC60",
+          "name": "TC60",
+          "type": "directory",
+          "size": 326184,
+          "ext": "",
+          "children": [
+            {
+              "path": "validation/TC60/animation.json",
+              "name": "animation.json",
+              "type": "file",
+              "size": 602,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/TC60/blender.json",
+              "name": "blender.json",
+              "type": "file",
+              "size": 2089,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/TC60/dynamics.json",
+              "name": "dynamics.json",
+              "type": "file",
+              "size": 344,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/TC60/excluded_pose.json",
+              "name": "excluded_pose.json",
+              "type": "file",
+              "size": 290,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/TC60/fresh_cad.json",
+              "name": "fresh_cad.json",
+              "type": "file",
+              "size": 4306,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/TC60/geometry.json",
+              "name": "geometry.json",
+              "type": "file",
+              "size": 11999,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/TC60/interference.json",
+              "name": "interference.json",
+              "type": "file",
+              "size": 304,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/TC60/linkage_sweep.csv",
+              "name": "linkage_sweep.csv",
+              "type": "file",
+              "size": 274924,
+              "ext": ".csv"
+            },
+            {
+              "path": "validation/TC60/motion.json",
+              "name": "motion.json",
+              "type": "file",
+              "size": 5366,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/TC60/rebuild.json",
+              "name": "rebuild.json",
+              "type": "file",
+              "size": 3611,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/TC60/section.json",
+              "name": "section.json",
+              "type": "file",
+              "size": 696,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/TC60/step.json",
+              "name": "step.json",
+              "type": "file",
+              "size": 21653,
+              "ext": ".json"
+            }
+          ]
         }
       ]
     },
@@ -5715,7 +9000,7 @@
       "path": "bom.csv",
       "name": "bom.csv",
       "type": "file",
-      "size": 15169,
+      "size": 20401,
       "ext": ".csv"
     },
     {
@@ -5729,21 +9014,21 @@
       "path": "materials_library.json",
       "name": "materials_library.json",
       "type": "file",
-      "size": 6750,
+      "size": 9136,
       "ext": ".json"
     },
     {
       "path": "parts.jsonl",
       "name": "parts.jsonl",
       "type": "file",
-      "size": 24286,
+      "size": 37020,
       "ext": ".jsonl"
     },
     {
       "path": "README.md",
       "name": "README.md",
       "type": "file",
-      "size": 2099,
+      "size": 2575,
       "ext": ".md"
     }
   ],
@@ -6349,6 +9634,208 @@
               0.144607,
               0.565011,
               0.290382
+            ]
+          ]
+        }
+      }
+    },
+    "training/TC60/surface_pairs.npz": {
+      "keys": [
+        "xyz_mm",
+        "xyz_exploded_mm",
+        "normal",
+        "part_number",
+        "mask_id",
+        "face_index",
+        "barycentric"
+      ],
+      "arrays": {
+        "xyz_mm": {
+          "shape": [
+            122880,
+            3
+          ],
+          "dtype": "<f4",
+          "min": -72.0,
+          "max": 148.0,
+          "sample": [
+            [
+              -4.96232,
+              -4.446183,
+              36.627728
+            ],
+            [
+              -9.882678,
+              5.266607,
+              41.52454
+            ],
+            [
+              -2.611584,
+              19.200001,
+              39.658741
+            ],
+            [
+              50.7486,
+              -1.286873,
+              14.060156
+            ],
+            [
+              59.02879,
+              -3.554023,
+              17.0
+            ]
+          ]
+        },
+        "xyz_exploded_mm": {
+          "shape": [
+            122880,
+            3
+          ],
+          "dtype": "<f4",
+          "min": -172.999908,
+          "max": 174.499954,
+          "sample": [
+            [
+              -143.962326,
+              -4.446183,
+              25.627726
+            ],
+            [
+              14.117322,
+              5.266607,
+              87.024727
+            ],
+            [
+              -8.611584,
+              2.0,
+              -84.341263
+            ],
+            [
+              135.748596,
+              -1.286873,
+              38.060158
+            ],
+            [
+              144.028793,
+              -3.554023,
+              41.0
+            ]
+          ]
+        },
+        "normal": {
+          "shape": [
+            122880,
+            3
+          ],
+          "dtype": "<f4",
+          "min": -1.0,
+          "max": 1.0,
+          "sample": [
+            [
+              -0.829037,
+              -0.0,
+              -0.559194
+            ],
+            [
+              -0.987716,
+              0.0,
+              0.15626
+            ],
+            [
+              0.0,
+              -1.0,
+              -0.0
+            ],
+            [
+              -0.32681,
+              -0.047971,
+              -0.943872
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "part_number": {
+          "shape": [
+            122880
+          ],
+          "dtype": "|u1",
+          "min": 1,
+          "max": 17,
+          "sample": [
+            2,
+            6,
+            10,
+            13,
+            13
+          ]
+        },
+        "mask_id": {
+          "shape": [
+            122880
+          ],
+          "dtype": "|u1",
+          "min": 1,
+          "max": 30,
+          "sample": [
+            3,
+            10,
+            18,
+            24,
+            24
+          ]
+        },
+        "face_index": {
+          "shape": [
+            122880
+          ],
+          "dtype": "<i4",
+          "min": 0,
+          "max": 144891,
+          "sample": [
+            18143,
+            68022,
+            97570,
+            121286,
+            132135
+          ]
+        },
+        "barycentric": {
+          "shape": [
+            122880,
+            3
+          ],
+          "dtype": "<f4",
+          "min": 1e-06,
+          "max": 0.99838,
+          "sample": [
+            [
+              0.129485,
+              0.544716,
+              0.325799
+            ],
+            [
+              0.307369,
+              0.631515,
+              0.061116
+            ],
+            [
+              0.471003,
+              0.181111,
+              0.347886
+            ],
+            [
+              0.129897,
+              0.26739,
+              0.602713
+            ],
+            [
+              0.241632,
+              0.201165,
+              0.557203
             ]
           ]
         }

@@ -103,4 +103,30 @@ export const MACHINES_OVERVIEW: MachineFallbackInfo[] = [
     defaultGlbPath: 'machines/machine_004_piston_crank/assembly_full.glb',
     animatedGlbPath: 'machines/machine_004_piston_crank/SC50-Motion.glb',
   },
+  {
+    id: 'machine_005_toggle_clamp',
+    code: 'TC60',
+    name: 'Vertical Hold-Down Toggle Clamp',
+    folder: 'machines/machine_005_toggle_clamp',
+    category: 'Over-Center Linkage Mechanism',
+    summary:
+      '60 mm reach vertical hold-down toggle clamp with manual lever, dual toggle plates, adjustable clamping spindle, and physical closed stop.',
+    kinematics: '4-bar over-center toggle locking linkage with mechanical stop',
+    materials: '1045 Medium Carbon Steel, 4140 Pivot Pins, Neoprene Pad',
+    defaultGlbPath: 'machines/machine_005_toggle_clamp/assembly_full.glb',
+    animatedGlbPath: 'machines/machine_005_toggle_clamp/TC60-Motion.glb',
+  },
+  {
+    id: 'machine_006_hand_drill',
+    code: 'HD48',
+    name: 'Manual Bevel-Gear Hand Drill',
+    folder: 'machines/machine_006_hand_drill',
+    category: 'Bevel-Gear Transmission & Chuck',
+    summary:
+      'Double-pinion manual hand drill with cast frame, bevel crown gear, dual pinions, three-jaw chuck, and ergonomic crank handle.',
+    kinematics: 'Orthogonal bevel-gear speed-multiplying drive with chuck rotation',
+    materials: 'Ductile Cast Iron, 20MnCr5 Gear Steel, Hardwood Handle',
+    defaultGlbPath: 'machines/machine_006_hand_drill/HD48-Motion.glb',
+    animatedGlbPath: 'machines/machine_006_hand_drill/HD48-Motion.glb',
+  },
 ];

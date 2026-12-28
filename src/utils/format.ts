@@ -46,7 +46,7 @@ export function getInspectorKind(extOrPath: string): InspectorKind {
   return 'unsupported';
 }
 
-export type MachineCode = 'BV100' | 'EGP20' | 'GD04-R2' | 'SC50';
+export type MachineCode = 'BV100' | 'EGP20' | 'GD04-R2' | 'SC50' | 'TC60' | 'HD48';
 
 export function matchesMachineFilter(filePath: string, machineCode: string): boolean {
   if (!machineCode || machineCode === 'ALL') return true;
@@ -57,5 +57,7 @@ export function matchesMachineFilter(filePath: string, machineCode: string): boo
   if (codeUpper === 'EGP20' && upper.includes('MACHINE_002_EXTERNAL_GEAR_PUMP')) return true;
   if (codeUpper === 'GD04-R2' && upper.includes('MACHINE_003_GENEVA_DRIVE')) return true;
   if (codeUpper === 'SC50' && upper.includes('MACHINE_004_PISTON_CRANK')) return true;
+  if (codeUpper === 'TC60' && upper.includes('MACHINE_005_TOGGLE_CLAMP')) return true;
+  if (codeUpper === 'HD48' && upper.includes('MACHINE_006_HAND_DRILL')) return true;
   return false;
 }
