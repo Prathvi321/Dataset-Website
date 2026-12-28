@@ -25,6 +25,38 @@
   background-size: 24px 24px;
 }
 
+/* Element 3: Exploded SVG interactive parts */
+.pump-part {
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.pump-part:hover,
+.pump-part.is-active {
+  filter: drop-shadow(0 0 8px rgba(37, 99, 235, 0.45));
+}
+
+.callout-group {
+  transition: opacity 0.45s ease;
+}
+
+.callout-line {
+  transition: stroke-dashoffset 0.7s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+}
+
+.callout-text {
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.callout-dimmed {
+  opacity: 0.28 !important;
+}
+
+.callout-highlighted text {
+  fill: #2563eb !important;
+  font-weight: 700 !important;
+}
+
 /* Checkerboard background for transparent PNG/SVG masks */
 .bg-checkerboard {
   background-color: #ffffff;

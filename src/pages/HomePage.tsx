@@ -12,29 +12,34 @@ import {
   Minus,
   Sparkles,
 } from 'lucide-react';
-import { MACHINES_OVERVIEW, SITE_CONFIG } from '../config/site';
+import { ExplodedPumpCard } from '../components/ExplodedPumpCard';
+import { MeshCompareCard } from '../components/MeshCompareCard';
+import { MACHINES_OVERVIEW, SITE_CONFIG, resolveAssetUrl } from '../config/site';
 import { useManifest } from '../hooks/useManifest';
 
 const ENGINEERING_TRIAD = [
   {
+    key: 'mesh',
     title: 'B-Rep & Mesh Geometry',
     icon: Box,
     description:
-      'Watertight STEP B-Rep solids paired with PBR-ready GLB assemblies, part-level meshes, technical orthographics, and multi-view RGB/depth/segmentation masks.',
+      'Watertight STEP B-Rep solids paired with PBR-ready GLB assemblies, technical orthographics, and RGB/depth/segmentation masks.',
   },
   {
+    key: 'kinematics',
     title: 'Kinematics & Physics',
     icon: Atom,
     description:
-      'Articulated joint constraints, DOF specifications, animated GLB kinematic cycles, and MP4 motion validations across screw, gear, indexing, and crank linkages.',
+      'Articulated joint constraints, DOF specifications, animated GLB kinematic cycles, and MP4 motion validations across linkages.',
   },
   {
+    key: 'materials',
     title: 'Material Science & DFM',
     icon: Layers,
     description:
-      'Per-part alloy & elastomer properties (Young’s modulus, yield strength, density, hardness), BOM tables, and manufacturing tolerances.',
+      'Per-part alloy & elastomer properties (Young’s modulus, yield strength, density, hardness), BOM tables, and tolerances.',
   },
-];
+] as const;
 
 const COMPARISON_ROWS = [
   {
@@ -129,16 +134,16 @@ export function HomePage() {
     <div className="bg-[#F8FAFC]">
       {/* TOP: Minimalist Whiteboard Hero + All 3 MVP Pillars at First Glance */}
       <section className="bg-whiteboard border-b border-slate-200">
-        <div className="mx-auto w-full max-w-[1680px] px-5 py-10 sm:px-8 lg:px-12 lg:py-12">
-          <div className="flex flex-col gap-9">
+        <div className="mx-auto w-full max-w-[1680px] px-5 py-6 sm:px-8 lg:px-12 lg:py-8">
+          <div className="flex flex-col gap-6">
             {/* Hero Header Row */}
-            <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-              <div className="max-w-3xl space-y-3">
-                <h1 className="text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl lg:text-5xl">
+            <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+              <div className="max-w-3xl space-y-2">
+                <h1 className="text-2xl font-bold tracking-tight text-[#0F172A] sm:text-3xl lg:text-4xl">
                   {SITE_CONFIG.brandName}
                 </h1>
 
-                <p className="max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+                <p className="max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">
                   A production-grade, multi-modal engineering dataset uniting{' '}
                   <strong className="font-semibold text-[#0F172A]">B-Rep geometry</strong>,{' '}
                   <strong className="font-semibold text-[#0F172A]">kinematic physics</strong>, and{' '}
@@ -150,7 +155,7 @@ export function HomePage() {
               <div className="flex flex-wrap items-center gap-3 shrink-0">
                 <Link
                   to="/dataset"
-                  className="inline-flex items-center gap-2 rounded-lg bg-[#2563EB] px-5 py-2.5 text-sm font-medium text-white shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md active:scale-[0.98]"
+                  className="inline-flex items-center gap-2 rounded-lg bg-[#2563EB] px-4 py-2 text-sm font-medium text-white shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md active:scale-[0.98]"
                 >
                   Explore Dataset Files
                   <ArrowRight className="h-4 w-4" />
@@ -159,7 +164,7 @@ export function HomePage() {
                   href={SITE_CONFIG.huggingfaceUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-5 py-2.5 text-sm font-medium text-[#0F172A] transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:bg-slate-50 hover:shadow-xs active:scale-[0.98]"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-[#0F172A] transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:bg-slate-50 hover:shadow-xs active:scale-[0.98]"
                 >
                   Hugging Face
                   <ExternalLink className="h-3.5 w-3.5 text-slate-400" />
@@ -167,31 +172,62 @@ export function HomePage() {
               </div>
             </div>
 
-            {/* Engineering Triad MVP: 3-Column First-Glance Grid */}
-            <div className="space-y-3">
+            {/* Engineering Triad MVP: 3-Column First-Glance Interactive Grid */}
+            <div className="space-y-2.5">
               <h2 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
                 Engineering Triad MVP
               </h2>
 
-              <div className="grid gap-5 md:grid-cols-3">
+              <div className="grid gap-4 md:grid-cols-3">
                 {ENGINEERING_TRIAD.map((pillar) => {
                   const Icon = pillar.icon;
                   return (
                     <div
                       key={pillar.title}
-                      className="group flex flex-col gap-3.5 rounded-xl border border-slate-200 bg-white/95 p-6 shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-md"
+                      className="group flex flex-col justify-between gap-3 rounded-xl border border-slate-200 bg-white/95 p-4 shadow-2xs transition-all duration-200 hover:border-blue-300 hover:shadow-md"
                     >
-                      <div className="flex items-center gap-3">
-                        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-[#F8FAFC] text-[#2563EB] transition-colors duration-200 group-hover:border-[#2563EB] group-hover:bg-[#2563EB] group-hover:text-white">
-                          <Icon className="h-5 w-5" />
+                      <div className="space-y-2">
+                        <div className="flex items-center gap-2.5">
+                          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-[#F8FAFC] text-[#2563EB] transition-colors duration-200 group-hover:border-[#2563EB] group-hover:bg-[#2563EB] group-hover:text-white">
+                            <Icon className="h-4 w-4" />
+                          </div>
+                          <h3 className="text-sm font-semibold text-[#0F172A] sm:text-base">
+                            {pillar.title}
+                          </h3>
                         </div>
-                        <h3 className="text-base font-semibold text-[#0F172A]">
-                          {pillar.title}
-                        </h3>
+                        <p className="text-xs leading-relaxed text-slate-600 sm:text-sm">
+                          {pillar.description}
+                        </p>
                       </div>
-                      <p className="text-sm leading-relaxed text-slate-600">
-                        {pillar.description}
-                      </p>
+
+                      {pillar.key === 'mesh' && <MeshCompareCard />}
+
+                      {pillar.key === 'kinematics' && (
+                        <div className="flex flex-col overflow-hidden rounded-lg border border-slate-200 bg-[#F8FAFC]">
+                          <div className="relative aspect-video w-full overflow-hidden bg-white">
+                            <video
+                              src={resolveAssetUrl('research/SC50/SC50-Preview.mp4')}
+                              autoPlay
+                              loop
+                              muted
+                              playsInline
+                              disablePictureInPicture
+                              controlsList="nodownload"
+                              className="h-full w-full object-contain"
+                            />
+                          </div>
+                          <div className="flex items-center justify-between border-t border-slate-200 bg-white px-3 py-2 text-[11px]">
+                            <span className="font-semibold text-[#0F172A]">
+                              SC50 Piston Crank Cutaway
+                            </span>
+                            <span className="font-mono text-slate-500">
+                              6s Kinematic Loop
+                            </span>
+                          </div>
+                        </div>
+                      )}
+
+                      {pillar.key === 'materials' && <ExplodedPumpCard />}
                     </div>
                   );
                 })}
