@@ -46,7 +46,7 @@ export function getInspectorKind(extOrPath: string): InspectorKind {
   return 'unsupported';
 }
 
-export type MachineCode = 'BV100' | 'EGP20' | 'GD04-R2' | 'SC50' | 'TC60' | 'HD48';
+export type MachineCode = 'BV100' | 'EGP20' | 'GD04-R2' | 'GD04-R3' | 'SC50' | 'TC60' | 'HD48';
 
 export function matchesMachineFilter(filePath: string, machineCode: string): boolean {
   if (!machineCode || machineCode === 'ALL') return true;
@@ -55,7 +55,20 @@ export function matchesMachineFilter(filePath: string, machineCode: string): boo
   if (upper.includes(codeUpper)) return true;
   if (codeUpper === 'BV100' && upper.includes('MACHINE_001_BENCH_VISE')) return true;
   if (codeUpper === 'EGP20' && upper.includes('MACHINE_002_EXTERNAL_GEAR_PUMP')) return true;
-  if (codeUpper === 'GD04-R2' && upper.includes('MACHINE_003_GENEVA_DRIVE')) return true;
+  if (
+    codeUpper === 'GD04-R2' &&
+    (upper.includes('MACHINE_003_GENEVA_DRIVE/') ||
+      upper.endsWith('MACHINE_003_GENEVA_DRIVE') ||
+      upper.includes('GD04_R2_'))
+  ) {
+    return true;
+  }
+  if (
+    codeUpper === 'GD04-R3' &&
+    (upper.includes('MACHINE_003_GENEVA_DRIVE_R3') || upper.includes('GD04_R3_'))
+  ) {
+    return true;
+  }
   if (codeUpper === 'SC50' && upper.includes('MACHINE_004_PISTON_CRANK')) return true;
   if (codeUpper === 'TC60' && upper.includes('MACHINE_005_TOGGLE_CLAMP')) return true;
   if (codeUpper === 'HD48' && upper.includes('MACHINE_006_HAND_DRILL')) return true;

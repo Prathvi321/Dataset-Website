@@ -341,7 +341,7 @@ export function HomePage() {
                 Stage-5 Assemblies
               </span>
               <h2 className="text-2xl font-bold tracking-tight text-[#0F172A]">
-                6 Included Mechanical Systems
+                7 Included Mechanical Assemblies
               </h2>
             </div>
             <Link

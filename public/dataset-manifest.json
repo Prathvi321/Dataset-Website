@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-28T12:59:28.159398+00:00",
+  "generated_at": "2026-12-28T13:19:58.611835+00:00",
   "summary": {
-    "machines": 6,
-    "total_files": 1058,
-    "total_size": 347066957,
+    "machines": 7,
+    "total_files": 1177,
+    "total_size": 382193363,
     "formats": {
       ".png": {
-        "count": 290,
-        "size": 170955272
+        "count": 340,
+        "size": 202424853
       },
       ".step": {
-        "count": 227,
-        "size": 46071797
+        "count": 241,
+        "size": 46529668
       },
       ".json": {
-        "count": 179,
-        "size": 2238385
+        "count": 208,
+        "size": 2302146
       },
       ".glb": {
-        "count": 102,
-        "size": 73852968
+        "count": 103,
+        "size": 74760916
       },
       ".svg": {
         "count": 102,
         "size": 1031477
       },
       ".py": {
-        "count": 71,
-        "size": 230426
+        "count": 85,
+        "size": 278262
       },
       ".jsonl": {
-        "count": 36,
-        "size": 1129620
+        "count": 41,
+        "size": 1200350
       },
       ".csv": {
-        "count": 20,
-        "size": 5553669
+        "count": 22,
+        "size": 5568667
       },
       ".md": {
-        "count": 7,
-        "size": 60564
+        "count": 8,
+        "size": 68144
       },
       ".pdf": {
-        "count": 7,
-        "size": 26229715
+        "count": 8,
+        "size": 28302109
       },
       "(no ext)": {
-        "count": 6,
-        "size": 119320
+        "count": 7,
+        "size": 132132
       },
       ".cpp": {
-        "count": 4,
-        "size": 3580
+        "count": 5,
+        "size": 4475
       },
       ".npz": {
         "count": 4,
@@ -129,6 +129,27 @@
         "research/GD04-R2/equations.json",
         "research/GD04-R2/sensitivity.json",
         "research/GD04-R2/sources.json"
+      ]
+    },
+    {
+      "id": "machine_003_geneva_drive_r3",
+      "code": "GD04-R3",
+      "name": "Four-slot external Geneva drive",
+      "description": "Play `machines/machine_003_geneva_drive/GD04-Motion.glb`. The crank turns four times in 12 seconds. Each pass indexes the wheel clockwise by 90\u00b0. Watch the small off-centre hole to track the wheel through the four similar silhouettes. The reference for dimensions is mid-index at 0\u00b0 input. The clip starts at \u221290\u00b0, so the reference pose first occurs at 0.75 s.",
+      "part_count": 14,
+      "total_parts": 21,
+      "glb_paths": [
+        "machines/machine_003_geneva_drive_r3/GD04-Motion.glb"
+      ],
+      "animated_glb_paths": [
+        "machines/machine_003_geneva_drive_r3/GD04-Motion.glb"
+      ],
+      "research_files": [
+        "research/GD04-R3/GD04-Research.pdf",
+        "research/GD04-R3/equations.json",
+        "research/GD04-R3/sensitivity.json",
+        "research/GD04-R3/slot_comparison.csv",
+        "research/GD04-R3/sources.json"
       ]
     },
     {
@@ -225,7 +246,7 @@
       "path": "machines",
       "name": "machines",
       "type": "directory",
-      "size": 164211260,
+      "size": 180618295,
       "ext": "",
       "children": [
         {
@@ -1585,6 +1606,357 @@
               "type": "file",
               "size": 440636,
               "ext": ".csv"
+            }
+          ]
+        },
+        {
+          "path": "machines/machine_003_geneva_drive_r3",
+          "name": "machine_003_geneva_drive_r3",
+          "type": "directory",
+          "size": 16407035,
+          "ext": "",
+          "children": [
+            {
+              "path": "machines/machine_003_geneva_drive_r3/depth",
+              "name": "depth",
+              "type": "directory",
+              "size": 298104,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/depth/assembled_iso.png",
+                  "name": "assembled_iso.png",
+                  "type": "file",
+                  "size": 71579,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/depth/end.png",
+                  "name": "end.png",
+                  "type": "file",
+                  "size": 11328,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/depth/exploded_view.png",
+                  "name": "exploded_view.png",
+                  "type": "file",
+                  "size": 85111,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/depth/front.png",
+                  "name": "front.png",
+                  "type": "file",
+                  "size": 9336,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/depth/phase_+020.png",
+                  "name": "phase_+020.png",
+                  "type": "file",
+                  "size": 12007,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/depth/phase_+045.png",
+                  "name": "phase_+045.png",
+                  "type": "file",
+                  "size": 12201,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/depth/phase_+090.png",
+                  "name": "phase_+090.png",
+                  "type": "file",
+                  "size": 11859,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/depth/phase_+180.png",
+                  "name": "phase_+180.png",
+                  "type": "file",
+                  "size": 11684,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/depth/phase_-020.png",
+                  "name": "phase_-020.png",
+                  "type": "file",
+                  "size": 12055,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/depth/phase_-045.png",
+                  "name": "phase_-045.png",
+                  "type": "file",
+                  "size": 12245,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/depth/top.png",
+                  "name": "top.png",
+                  "type": "file",
+                  "size": 11034,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/depth/underside.png",
+                  "name": "underside.png",
+                  "type": "file",
+                  "size": 37665,
+                  "ext": ".png"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_003_geneva_drive_r3/masks",
+              "name": "masks",
+              "type": "directory",
+              "size": 72245,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/masks/assembled_iso.png",
+                  "name": "assembled_iso.png",
+                  "type": "file",
+                  "size": 6510,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/masks/end.png",
+                  "name": "end.png",
+                  "type": "file",
+                  "size": 3097,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/masks/exploded_view.png",
+                  "name": "exploded_view.png",
+                  "type": "file",
+                  "size": 5773,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/masks/front.png",
+                  "name": "front.png",
+                  "type": "file",
+                  "size": 2579,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/masks/phase_+020.png",
+                  "name": "phase_+020.png",
+                  "type": "file",
+                  "size": 7454,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/masks/phase_+045.png",
+                  "name": "phase_+045.png",
+                  "type": "file",
+                  "size": 7467,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/masks/phase_+090.png",
+                  "name": "phase_+090.png",
+                  "type": "file",
+                  "size": 7290,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/masks/phase_+180.png",
+                  "name": "phase_+180.png",
+                  "type": "file",
+                  "size": 6883,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/masks/phase_-020.png",
+                  "name": "phase_-020.png",
+                  "type": "file",
+                  "size": 7411,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/masks/phase_-045.png",
+                  "name": "phase_-045.png",
+                  "type": "file",
+                  "size": 7483,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/masks/top.png",
+                  "name": "top.png",
+                  "type": "file",
+                  "size": 6599,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/masks/underside.png",
+                  "name": "underside.png",
+                  "type": "file",
+                  "size": 3699,
+                  "ext": ".png"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_003_geneva_drive_r3/renders",
+              "name": "renders",
+              "type": "directory",
+              "size": 15079457,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/renders/assembled_iso.png",
+                  "name": "assembled_iso.png",
+                  "type": "file",
+                  "size": 1202206,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/renders/end.png",
+                  "name": "end.png",
+                  "type": "file",
+                  "size": 1141843,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/renders/exploded_view.png",
+                  "name": "exploded_view.png",
+                  "type": "file",
+                  "size": 1012185,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/renders/front.png",
+                  "name": "front.png",
+                  "type": "file",
+                  "size": 897039,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/renders/phase_+020.png",
+                  "name": "phase_+020.png",
+                  "type": "file",
+                  "size": 1396030,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/renders/phase_+045.png",
+                  "name": "phase_+045.png",
+                  "type": "file",
+                  "size": 1398251,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/renders/phase_+090.png",
+                  "name": "phase_+090.png",
+                  "type": "file",
+                  "size": 1396014,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/renders/phase_+180.png",
+                  "name": "phase_+180.png",
+                  "type": "file",
+                  "size": 1394927,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/renders/phase_-020.png",
+                  "name": "phase_-020.png",
+                  "type": "file",
+                  "size": 1392080,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/renders/phase_-045.png",
+                  "name": "phase_-045.png",
+                  "type": "file",
+                  "size": 1392954,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/renders/top.png",
+                  "name": "top.png",
+                  "type": "file",
+                  "size": 1342975,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_003_geneva_drive_r3/renders/underside.png",
+                  "name": "underside.png",
+                  "type": "file",
+                  "size": 1112953,
+                  "ext": ".png"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_003_geneva_drive_r3/cameras.json",
+              "name": "cameras.json",
+              "type": "file",
+              "size": 8213,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_003_geneva_drive_r3/GD04-Motion.glb",
+              "name": "GD04-Motion.glb",
+              "type": "file",
+              "size": 907948,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_003_geneva_drive_r3/instances.jsonl",
+              "name": "instances.jsonl",
+              "type": "file",
+              "size": 4079,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "machines/machine_003_geneva_drive_r3/machine_metadata.json",
+              "name": "machine_metadata.json",
+              "type": "file",
+              "size": 1912,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_003_geneva_drive_r3/manifest.json",
+              "name": "manifest.json",
+              "type": "file",
+              "size": 1103,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_003_geneva_drive_r3/physics.json",
+              "name": "physics.json",
+              "type": "file",
+              "size": 856,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_003_geneva_drive_r3/README.md",
+              "name": "README.md",
+              "type": "file",
+              "size": 7274,
+              "ext": ".md"
+            },
+            {
+              "path": "machines/machine_003_geneva_drive_r3/scenarios.csv",
+              "name": "scenarios.csv",
+              "type": "file",
+              "size": 13032,
+              "ext": ".csv"
+            },
+            {
+              "path": "machines/machine_003_geneva_drive_r3/SHA256SUMS",
+              "name": "SHA256SUMS",
+              "type": "file",
+              "size": 12812,
+              "ext": "(no ext)"
             }
           ]
         },
@@ -3372,7 +3744,7 @@
       "path": "parts_library",
       "name": "parts_library",
       "type": "directory",
-      "size": 131160658,
+      "size": 147652943,
       "ext": "",
       "children": [
         {
@@ -4925,6 +5297,426 @@
               "name": "part_base.json",
               "type": "file",
               "size": 2125,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p01_base_plate",
+          "name": "gd04_r3_p01_base_plate",
+          "type": "directory",
+          "size": 1149723,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p01_base_plate/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1079323,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p01_base_plate/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 69239,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p01_base_plate/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1161,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p02_flanged_bushing",
+          "name": "gd04_r3_p02_flanged_bushing",
+          "type": "directory",
+          "size": 1525779,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p02_flanged_bushing/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1511557,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p02_flanged_bushing/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 13196,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p02_flanged_bushing/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1026,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p03_input_shaft",
+          "name": "gd04_r3_p03_input_shaft",
+          "type": "directory",
+          "size": 843840,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p03_input_shaft/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 822389,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p03_input_shaft/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 20358,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p03_input_shaft/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1093,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p04_output_shaft",
+          "name": "gd04_r3_p04_output_shaft",
+          "type": "directory",
+          "size": 868090,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p04_output_shaft/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 846642,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p04_output_shaft/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 20353,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p04_output_shaft/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1095,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p05_drive_crank",
+          "name": "gd04_r3_p05_drive_crank",
+          "type": "directory",
+          "size": 1574685,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p05_drive_crank/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1537416,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p05_drive_crank/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 35958,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p05_drive_crank/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1311,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p06_index_pin",
+          "name": "gd04_r3_p06_index_pin",
+          "type": "directory",
+          "size": 932266,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p06_index_pin/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 899925,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p06_index_pin/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 31325,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p06_index_pin/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1016,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p07_geneva_wheel",
+          "name": "gd04_r3_p07_geneva_wheel",
+          "type": "directory",
+          "size": 1484452,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p07_geneva_wheel/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1381263,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p07_geneva_wheel/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 101892,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p07_geneva_wheel/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1297,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p08_upper_collar",
+          "name": "gd04_r3_p08_upper_collar",
+          "type": "directory",
+          "size": 1375825,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p08_upper_collar/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1365629,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p08_upper_collar/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9311,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p08_upper_collar/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 885,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p09_hand_crank",
+          "name": "gd04_r3_p09_hand_crank",
+          "type": "directory",
+          "size": 1119804,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p09_hand_crank/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1053108,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p09_hand_crank/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 65623,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p09_hand_crank/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1073,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p10_mount_screw",
+          "name": "gd04_r3_p10_mount_screw",
+          "type": "directory",
+          "size": 884915,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p10_mount_screw/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 852519,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p10_mount_screw/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 31349,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p10_mount_screw/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1047,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p11_input_thrust_washer",
+          "name": "gd04_r3_p11_input_thrust_washer",
+          "type": "directory",
+          "size": 993977,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p11_input_thrust_washer/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 983789,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p11_input_thrust_washer/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9325,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p11_input_thrust_washer/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 863,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p12_output_spacer",
+          "name": "gd04_r3_p12_output_spacer",
+          "type": "directory",
+          "size": 1599675,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p12_output_spacer/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1589446,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p12_output_spacer/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9329,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p12_output_spacer/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 900,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p13_cap_washer",
+          "name": "gd04_r3_p13_cap_washer",
+          "type": "directory",
+          "size": 1070348,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p13_cap_washer/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1060171,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p13_cap_washer/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9314,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p13_cap_washer/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 863,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/gd04_r3_p14_retaining_screw",
+          "name": "gd04_r3_p14_retaining_screw",
+          "type": "directory",
+          "size": 1068906,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/gd04_r3_p14_retaining_screw/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 1036598,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/gd04_r3_p14_retaining_screw/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 31299,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/gd04_r3_p14_retaining_screw/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1009,
               "ext": ".json"
             }
           ]
@@ -7477,7 +8269,7 @@
       "path": "research",
       "name": "research",
       "type": "directory",
-      "size": 29455029,
+      "size": 31540789,
       "ext": "",
       "children": [
         {
@@ -7543,6 +8335,50 @@
               "name": "sources.json",
               "type": "file",
               "size": 4687,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "research/GD04-R3",
+          "name": "GD04-R3",
+          "type": "directory",
+          "size": 2085760,
+          "ext": "",
+          "children": [
+            {
+              "path": "research/GD04-R3/equations.json",
+              "name": "equations.json",
+              "type": "file",
+              "size": 6070,
+              "ext": ".json"
+            },
+            {
+              "path": "research/GD04-R3/GD04-Research.pdf",
+              "name": "GD04-Research.pdf",
+              "type": "file",
+              "size": 2072394,
+              "ext": ".pdf"
+            },
+            {
+              "path": "research/GD04-R3/sensitivity.json",
+              "name": "sensitivity.json",
+              "type": "file",
+              "size": 1597,
+              "ext": ".json"
+            },
+            {
+              "path": "research/GD04-R3/slot_comparison.csv",
+              "name": "slot_comparison.csv",
+              "type": "file",
+              "size": 1001,
+              "ext": ".csv"
+            },
+            {
+              "path": "research/GD04-R3/sources.json",
+              "name": "sources.json",
+              "type": "file",
+              "size": 4698,
               "ext": ".json"
             }
           ]
@@ -7678,7 +8514,7 @@
       "path": "tools",
       "name": "tools",
       "type": "directory",
-      "size": 234006,
+      "size": 282737,
       "ext": "",
       "children": [
         {
@@ -7881,6 +8717,129 @@
               "name": "verify_sweep.py",
               "type": "file",
               "size": 3487,
+              "ext": ".py"
+            }
+          ]
+        },
+        {
+          "path": "tools/GD04-R3",
+          "name": "GD04-R3",
+          "type": "directory",
+          "size": 48731,
+          "ext": "",
+          "children": [
+            {
+              "path": "tools/GD04-R3/vision",
+              "name": "vision",
+              "type": "directory",
+              "size": 7937,
+              "ext": "",
+              "children": [
+                {
+                  "path": "tools/GD04-R3/vision/labels.py",
+                  "name": "labels.py",
+                  "type": "file",
+                  "size": 2099,
+                  "ext": ".py"
+                },
+                {
+                  "path": "tools/GD04-R3/vision/mask.cpp",
+                  "name": "mask.cpp",
+                  "type": "file",
+                  "size": 895,
+                  "ext": ".cpp"
+                },
+                {
+                  "path": "tools/GD04-R3/vision/render.py",
+                  "name": "render.py",
+                  "type": "file",
+                  "size": 4943,
+                  "ext": ".py"
+                }
+              ]
+            },
+            {
+              "path": "tools/GD04-R3/build_cad.py",
+              "name": "build_cad.py",
+              "type": "file",
+              "size": 4793,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/GD04-R3/compare_slots.py",
+              "name": "compare_slots.py",
+              "type": "file",
+              "size": 1454,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/GD04-R3/export_cad.py",
+              "name": "export_cad.py",
+              "type": "file",
+              "size": 1349,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/GD04-R3/export_glb.py",
+              "name": "export_glb.py",
+              "type": "file",
+              "size": 6313,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/GD04-R3/kinematics.py",
+              "name": "kinematics.py",
+              "type": "file",
+              "size": 1042,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/GD04-R3/load_training.py",
+              "name": "load_training.py",
+              "type": "file",
+              "size": 2882,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/GD04-R3/physics.py",
+              "name": "physics.py",
+              "type": "file",
+              "size": 6433,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/GD04-R3/verify_animation.py",
+              "name": "verify_animation.py",
+              "type": "file",
+              "size": 1889,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/GD04-R3/verify_geometry.py",
+              "name": "verify_geometry.py",
+              "type": "file",
+              "size": 4810,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/GD04-R3/verify_limits.py",
+              "name": "verify_limits.py",
+              "type": "file",
+              "size": 1456,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/GD04-R3/verify_step.py",
+              "name": "verify_step.py",
+              "type": "file",
+              "size": 2713,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/GD04-R3/verify_sweep.py",
+              "name": "verify_sweep.py",
+              "type": "file",
+              "size": 5660,
               "ext": ".py"
             }
           ]
@@ -8302,7 +9261,7 @@
       "path": "training",
       "name": "training",
       "type": "directory",
-      "size": 21013472,
+      "size": 21075611,
       "ext": "",
       "children": [
         {
@@ -8417,6 +9376,43 @@
               "name": "visibility.jsonl",
               "type": "file",
               "size": 40424,
+              "ext": ".jsonl"
+            }
+          ]
+        },
+        {
+          "path": "training/GD04-R3",
+          "name": "GD04-R3",
+          "type": "directory",
+          "size": 62139,
+          "ext": "",
+          "children": [
+            {
+              "path": "training/GD04-R3/assembly_sequence.jsonl",
+              "name": "assembly_sequence.jsonl",
+              "type": "file",
+              "size": 2019,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/GD04-R3/failure_hypotheses.jsonl",
+              "name": "failure_hypotheses.jsonl",
+              "type": "file",
+              "size": 3996,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/GD04-R3/questions.jsonl",
+              "name": "questions.jsonl",
+              "type": "file",
+              "size": 48519,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/GD04-R3/relationships.jsonl",
+              "name": "relationships.jsonl",
+              "type": "file",
+              "size": 7605,
               "ext": ".jsonl"
             }
           ]
@@ -8629,7 +9625,7 @@
       "path": "validation",
       "name": "validation",
       "type": "directory",
-      "size": 923140,
+      "size": 947813,
       "ext": "",
       "children": [
         {
@@ -8768,6 +9764,71 @@
               "type": "file",
               "size": 183432,
               "ext": ".csv"
+            }
+          ]
+        },
+        {
+          "path": "validation/GD04-R3",
+          "name": "GD04-R3",
+          "type": "directory",
+          "size": 24673,
+          "ext": "",
+          "children": [
+            {
+              "path": "validation/GD04-R3/animation.json",
+              "name": "animation.json",
+              "type": "file",
+              "size": 656,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/GD04-R3/geometry.json",
+              "name": "geometry.json",
+              "type": "file",
+              "size": 8902,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/GD04-R3/interference.json",
+              "name": "interference.json",
+              "type": "file",
+              "size": 304,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/GD04-R3/physics_checks.json",
+              "name": "physics_checks.json",
+              "type": "file",
+              "size": 434,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/GD04-R3/solid_properties.json",
+              "name": "solid_properties.json",
+              "type": "file",
+              "size": 8277,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/GD04-R3/step_limits.json",
+              "name": "step_limits.json",
+              "type": "file",
+              "size": 1501,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/GD04-R3/sweep.json",
+              "name": "sweep.json",
+              "type": "file",
+              "size": 3446,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/GD04-R3/vision.json",
+              "name": "vision.json",
+              "type": "file",
+              "size": 1153,
+              "ext": ".json"
             }
           ]
         },
@@ -9000,7 +10061,7 @@
       "path": "bom.csv",
       "name": "bom.csv",
       "type": "file",
-      "size": 20401,
+      "size": 21366,
       "ext": ".csv"
     },
     {
@@ -9021,14 +10082,14 @@
       "path": "parts.jsonl",
       "name": "parts.jsonl",
       "type": "file",
-      "size": 37020,
+      "size": 41532,
       "ext": ".jsonl"
     },
     {
       "path": "README.md",
       "name": "README.md",
       "type": "file",
-      "size": 2575,
+      "size": 2881,
       "ext": ".md"
     }
   ],

@@ -82,7 +82,7 @@ export const MACHINES_OVERVIEW: MachineFallbackInfo[] = [
   {
     id: 'machine_003_geneva_drive',
     code: 'GD04-R2',
-    name: '4-Slot Geneva Drive',
+    name: '4-Slot Geneva Drive (Rev 2)',
     folder: 'machines/machine_003_geneva_drive',
     category: 'Intermittent Indexing Mechanism',
     summary:
@@ -91,6 +91,19 @@ export const MACHINES_OVERVIEW: MachineFallbackInfo[] = [
     materials: '4140 Pre-Hardened Steel, C93200 Bearing Bronze, 6061-T6 Frame',
     defaultGlbPath: 'machines/machine_003_geneva_drive/assembly_full.glb',
     animatedGlbPath: 'machines/machine_003_geneva_drive/GD04-Motion.glb',
+  },
+  {
+    id: 'machine_003_geneva_drive_r3',
+    code: 'GD04-R3',
+    name: '4-Slot Geneva Drive (Rev 3)',
+    folder: 'machines/machine_003_geneva_drive_r3',
+    category: 'Intermittent Indexing Mechanism',
+    summary:
+      'Revision 3 of the four-slot external Geneva drive with updated off-centre tracking hole, refined mid-index 0-degree reference pose, and 12-second 4-turn cycle.',
+    kinematics: '4-turn 12s intermittent 90-degree clockwise indexing cycle',
+    materials: '4140 Pre-Hardened Steel, C93200 Bearing Bronze, 6061-T6 Frame',
+    defaultGlbPath: 'machines/machine_003_geneva_drive_r3/GD04-Motion.glb',
+    animatedGlbPath: 'machines/machine_003_geneva_drive_r3/GD04-Motion.glb',
   },
   {
     id: 'machine_004_piston_crank',
