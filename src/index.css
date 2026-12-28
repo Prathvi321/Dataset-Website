@@ -18,6 +18,13 @@
   }
 }
 
+/* Subtle whiteboard dot-grid background */
+.bg-whiteboard {
+  background-color: #ffffff;
+  background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
 /* Checkerboard background for transparent PNG/SVG masks */
 .bg-checkerboard {
   background-color: #ffffff;

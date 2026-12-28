@@ -193,7 +193,7 @@ export function DatasetPage() {
   };
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+    <div className="mx-auto w-full max-w-[1680px] px-5 py-6 sm:px-8 lg:px-12">
       {/* Page Header */}
       <div className="mb-5 flex flex-col justify-between gap-3 border-b border-slate-200 pb-4 sm:flex-row sm:items-center">
         <div>

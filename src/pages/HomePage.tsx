@@ -12,7 +12,6 @@ import {
   Minus,
   Sparkles,
 } from 'lucide-react';
-import { Hero3DShowcase } from '../components/Hero3DShowcase';
 import { MACHINES_OVERVIEW, SITE_CONFIG } from '../config/site';
 import { useManifest } from '../hooks/useManifest';
 import { formatBytes } from '../utils/format';
@@ -132,110 +131,103 @@ export function HomePage() {
 
   return (
     <div className="bg-[#F8FAFC]">
-      {/* TOP: Hero + Engineering Triad + 3D Showcase */}
-      <section className="border-b border-slate-200 bg-white">
-        <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-          <div className="grid items-start gap-10 lg:grid-cols-12">
-            {/* Left Column: Description & Engineering Triad MVP */}
-            <div className="space-y-7 lg:col-span-5">
-              <div className="space-y-4">
-                <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50/70 px-3 py-1 font-mono text-xs font-medium text-[#2563EB]">
+      {/* TOP: Minimalist Whiteboard Hero + All 3 MVP Pillars at First Glance */}
+      <section className="bg-whiteboard border-b border-slate-200">
+        <div className="mx-auto w-full max-w-[1680px] px-5 py-10 sm:px-8 lg:px-12 lg:py-14">
+          <div className="flex flex-col gap-10">
+            {/* Hero Header Row */}
+            <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+              <div className="max-w-3xl space-y-4">
+                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1 font-mono text-xs font-medium text-[#2563EB] shadow-2xs">
                   <span>Stage-5 Relational CAD Benchmark</span>
                   {totalFiles ? (
                     <>
-                      <span className="text-blue-300">&bull;</span>
-                      <span>{totalFiles.toLocaleString()} files</span>
+                      <span className="text-slate-300">&bull;</span>
+                      <span className="text-slate-600">{totalFiles.toLocaleString()} files</span>
                     </>
                   ) : null}
                   {totalSize ? (
                     <>
-                      <span className="text-blue-300">&bull;</span>
-                      <span>{formatBytes(totalSize)}</span>
+                      <span className="text-slate-300">&bull;</span>
+                      <span className="text-slate-600">{formatBytes(totalSize)}</span>
                     </>
                   ) : null}
                 </div>
 
-                <h1 className="text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
+                <h1 className="text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl lg:text-5xl">
                   {SITE_CONFIG.brandName}
                 </h1>
 
-                <p className="text-base leading-relaxed text-slate-600">
-                  A production-grade, multi-modal engineering dataset bridging{' '}
-                  <strong className="font-semibold text-[#0F172A]">
-                    B-Rep geometry
-                  </strong>
-                  ,{' '}
-                  <strong className="font-semibold text-[#0F172A]">
-                    kinematic physics
-                  </strong>
-                  , and{' '}
-                  <strong className="font-semibold text-[#0F172A]">
-                    material science
-                  </strong>{' '}
-                  across four complete industrial mechanisms.
+                <p className="max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+                  A production-grade, multi-modal engineering dataset uniting{' '}
+                  <strong className="font-semibold text-[#0F172A]">B-Rep geometry</strong>,{' '}
+                  <strong className="font-semibold text-[#0F172A]">kinematic physics</strong>, and{' '}
+                  <strong className="font-semibold text-[#0F172A]">material science</strong> across
+                  four complete industrial mechanisms.
                 </p>
-
-                <div className="flex flex-wrap items-center gap-3 pt-1">
-                  <Link
-                    to="/dataset"
-                    className="inline-flex items-center gap-2 rounded-lg bg-[#2563EB] px-4 py-2.5 text-sm font-medium text-white shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md active:scale-[0.98]"
-                  >
-                    Explore Dataset Files
-                    <ArrowRight className="h-4 w-4" />
-                  </Link>
-                  <a
-                    href={SITE_CONFIG.huggingfaceUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-[#0F172A] transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:bg-slate-50 hover:shadow-xs active:scale-[0.98]"
-                  >
-                    Hugging Face
-                    <ExternalLink className="h-3.5 w-3.5 text-slate-400" />
-                  </a>
-                </div>
               </div>
 
-              {/* Engineering Triad MVP Cards */}
-              <div className="space-y-3 pt-2">
-                <h2 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
-                  Engineering Triad MVP
-                </h2>
-                <div className="space-y-2.5">
-                  {ENGINEERING_TRIAD.map((pillar) => {
-                    const Icon = pillar.icon;
-                    return (
-                      <div
-                        key={pillar.title}
-                        className="group flex gap-3.5 rounded-xl border border-slate-200 bg-[#F8FAFC] p-3.5 transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:bg-white hover:shadow-sm"
-                      >
-                        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-white text-[#2563EB] transition-colors duration-200 group-hover:border-[#2563EB] group-hover:bg-[#2563EB] group-hover:text-white">
-                          <Icon className="h-4 w-4" />
-                        </div>
-                        <div className="space-y-0.5">
-                          <h3 className="text-sm font-semibold text-[#0F172A]">
-                            {pillar.title}
-                          </h3>
-                          <p className="text-xs leading-relaxed text-slate-600">
-                            {pillar.description}
-                          </p>
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
+              <div className="flex flex-wrap items-center gap-3 shrink-0">
+                <Link
+                  to="/dataset"
+                  className="inline-flex items-center gap-2 rounded-lg bg-[#2563EB] px-5 py-2.5 text-sm font-medium text-white shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md active:scale-[0.98]"
+                >
+                  Explore Dataset Files
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+                <a
+                  href={SITE_CONFIG.huggingfaceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-5 py-2.5 text-sm font-medium text-[#0F172A] transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:bg-slate-50 hover:shadow-xs active:scale-[0.98]"
+                >
+                  Hugging Face
+                  <ExternalLink className="h-3.5 w-3.5 text-slate-400" />
+                </a>
               </div>
             </div>
 
-            {/* Right Column: Interactive Three.js 3D Showcase */}
-            <div className="lg:col-span-7">
-              <Hero3DShowcase manifestMachines={manifest?.machines} />
+            {/* Engineering Triad MVP: 3-Column First-Glance Grid */}
+            <div className="space-y-3">
+              <div className="flex items-center justify-between">
+                <h2 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
+                  Engineering Triad MVP
+                </h2>
+                <span className="hidden font-mono text-xs text-slate-400 sm:inline">
+                  4 Machines &bull; 59 Unique Parts &bull; 13 Formats &bull; 100% Original IP
+                </span>
+              </div>
+
+              <div className="grid gap-5 md:grid-cols-3">
+                {ENGINEERING_TRIAD.map((pillar) => {
+                  const Icon = pillar.icon;
+                  return (
+                    <div
+                      key={pillar.title}
+                      className="group flex flex-col gap-3.5 rounded-xl border border-slate-200 bg-white/95 p-6 shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-md"
+                    >
+                      <div className="flex items-center gap-3">
+                        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-[#F8FAFC] text-[#2563EB] transition-colors duration-200 group-hover:border-[#2563EB] group-hover:bg-[#2563EB] group-hover:text-white">
+                          <Icon className="h-5 w-5" />
+                        </div>
+                        <h3 className="text-base font-semibold text-[#0F172A]">
+                          {pillar.title}
+                        </h3>
+                      </div>
+                      <p className="text-sm leading-relaxed text-slate-600">
+                        {pillar.description}
+                      </p>
+                    </div>
+                  );
+                })}
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       {/* MIDDLE: Comparison Table, Target AI Industries, 4 Included Machines */}
-      <section className="mx-auto max-w-7xl space-y-16 px-4 py-14 sm:px-6 lg:px-8">
+      <section className="mx-auto w-full max-w-[1680px] space-y-14 px-5 py-12 sm:px-8 lg:px-12">
         {/* Why Better Than Existing Datasets */}
         <div className="space-y-5">
           <div className="max-w-2xl space-y-1.5">
@@ -409,7 +401,7 @@ export function HomePage() {
 
       {/* BELOW: Access & Repositories Section */}
       <section className="border-t border-slate-200 bg-white">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+        <div className="mx-auto w-full max-w-[1680px] px-5 py-12 sm:px-8 lg:px-12">
           <div className="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6 sm:p-8">
             <div className="grid items-center gap-6 lg:grid-cols-12">
               <div className="space-y-2 lg:col-span-7">

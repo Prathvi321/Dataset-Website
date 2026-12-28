@@ -5,7 +5,7 @@ import { SITE_CONFIG } from '../config/site';
 export function Footer() {
   return (
     <footer className="border-t border-slate-200 bg-white">
-      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full max-w-[1680px] px-5 py-10 sm:px-8 lg:px-12">
         <div className="grid gap-8 md:grid-cols-3">
           <div className="space-y-3">
             <div className="flex items-center gap-2">
