@@ -2,7 +2,7 @@
   "generated_at": "2026-12-28T07:30:31.956725+00:00",
   "summary": {
     "machines": 4,
-    "total_files": 682,
+    "total_files": 668,
     "total_size": 263127431,
     "formats": {
       ".png": {
@@ -65,7 +65,8 @@
         "count": 1,
         "size": 260
       }
-    }
+    },
+    "total_size_bytes": 247456619
   },
   "machines": [
     {
@@ -118,13 +119,7 @@
       "glb_paths": [
         "machines/machine_003_geneva_drive/GD04-Motion.glb",
         "machines/machine_003_geneva_drive/assembly_exploded.glb",
-        "machines/machine_003_geneva_drive/assembly_full.glb",
-        "machines/machine_003_geneva_drive/phase_+020.glb",
-        "machines/machine_003_geneva_drive/phase_+045.glb",
-        "machines/machine_003_geneva_drive/phase_+090.glb",
-        "machines/machine_003_geneva_drive/phase_+180.glb",
-        "machines/machine_003_geneva_drive/phase_-020.glb",
-        "machines/machine_003_geneva_drive/phase_-045.glb"
+        "machines/machine_003_geneva_drive/assembly_full.glb"
       ],
       "animated_glb_paths": [
         "machines/machine_003_geneva_drive/GD04-Motion.glb",
@@ -148,15 +143,7 @@
         "machines/machine_004_piston_crank/SC50-Cutaway.glb",
         "machines/machine_004_piston_crank/SC50-Motion.glb",
         "machines/machine_004_piston_crank/assembly_exploded.glb",
-        "machines/machine_004_piston_crank/assembly_full.glb",
-        "machines/machine_004_piston_crank/section_000.glb",
-        "machines/machine_004_piston_crank/section_045.glb",
-        "machines/machine_004_piston_crank/section_090.glb",
-        "machines/machine_004_piston_crank/section_135.glb",
-        "machines/machine_004_piston_crank/section_180.glb",
-        "machines/machine_004_piston_crank/section_225.glb",
-        "machines/machine_004_piston_crank/section_270.glb",
-        "machines/machine_004_piston_crank/section_315.glb"
+        "machines/machine_004_piston_crank/assembly_full.glb"
       ],
       "animated_glb_paths": [
         "machines/machine_004_piston_crank/SC50-Cutaway.glb",
@@ -1498,48 +1485,6 @@
               "ext": ".csv"
             },
             {
-              "path": "machines/machine_003_geneva_drive/phase_+020.glb",
-              "name": "phase_+020.glb",
-              "type": "file",
-              "size": 803972,
-              "ext": ".glb"
-            },
-            {
-              "path": "machines/machine_003_geneva_drive/phase_+045.glb",
-              "name": "phase_+045.glb",
-              "type": "file",
-              "size": 803972,
-              "ext": ".glb"
-            },
-            {
-              "path": "machines/machine_003_geneva_drive/phase_+090.glb",
-              "name": "phase_+090.glb",
-              "type": "file",
-              "size": 803952,
-              "ext": ".glb"
-            },
-            {
-              "path": "machines/machine_003_geneva_drive/phase_+180.glb",
-              "name": "phase_+180.glb",
-              "type": "file",
-              "size": 803856,
-              "ext": ".glb"
-            },
-            {
-              "path": "machines/machine_003_geneva_drive/phase_-020.glb",
-              "name": "phase_-020.glb",
-              "type": "file",
-              "size": 803968,
-              "ext": ".glb"
-            },
-            {
-              "path": "machines/machine_003_geneva_drive/phase_-045.glb",
-              "name": "phase_-045.glb",
-              "type": "file",
-              "size": 803968,
-              "ext": ".glb"
-            },
-            {
               "path": "machines/machine_003_geneva_drive/physics.json",
               "name": "physics.json",
               "type": "file",
@@ -2269,62 +2214,6 @@
               "type": "file",
               "size": 10844,
               "ext": ".csv"
-            },
-            {
-              "path": "machines/machine_004_piston_crank/section_000.glb",
-              "name": "section_000.glb",
-              "type": "file",
-              "size": 1355544,
-              "ext": ".glb"
-            },
-            {
-              "path": "machines/machine_004_piston_crank/section_045.glb",
-              "name": "section_045.glb",
-              "type": "file",
-              "size": 1355964,
-              "ext": ".glb"
-            },
-            {
-              "path": "machines/machine_004_piston_crank/section_090.glb",
-              "name": "section_090.glb",
-              "type": "file",
-              "size": 1355932,
-              "ext": ".glb"
-            },
-            {
-              "path": "machines/machine_004_piston_crank/section_135.glb",
-              "name": "section_135.glb",
-              "type": "file",
-              "size": 1355988,
-              "ext": ".glb"
-            },
-            {
-              "path": "machines/machine_004_piston_crank/section_180.glb",
-              "name": "section_180.glb",
-              "type": "file",
-              "size": 1355820,
-              "ext": ".glb"
-            },
-            {
-              "path": "machines/machine_004_piston_crank/section_225.glb",
-              "name": "section_225.glb",
-              "type": "file",
-              "size": 1355968,
-              "ext": ".glb"
-            },
-            {
-              "path": "machines/machine_004_piston_crank/section_270.glb",
-              "name": "section_270.glb",
-              "type": "file",
-              "size": 1355936,
-              "ext": ".glb"
-            },
-            {
-              "path": "machines/machine_004_piston_crank/section_315.glb",
-              "name": "section_315.glb",
-              "type": "file",
-              "size": 1355972,
-              "ext": ".glb"
             },
             {
               "path": "machines/machine_004_piston_crank/section_display.step",

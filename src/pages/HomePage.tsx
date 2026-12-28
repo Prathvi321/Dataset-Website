@@ -153,20 +153,24 @@ export function HomePage() {
               </div>
 
               <div className="flex flex-wrap items-center gap-3 shrink-0">
-                <Link
-                  to="/dataset"
-                  className="inline-flex items-center gap-2 rounded-lg bg-[#2563EB] px-4 py-2 text-sm font-medium text-white shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-md active:scale-[0.98]"
-                >
-                  Explore Dataset Files
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
                 <a
                   href={SITE_CONFIG.huggingfaceUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-[#0F172A] transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:bg-slate-50 hover:shadow-xs active:scale-[0.98]"
+                  className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-[#0F172A] shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:bg-slate-50 hover:shadow-md active:scale-[0.98]"
                 >
-                  Hugging Face
+                  <img src="/hf-logo.svg" alt="" className="h-4.5 w-4.5" />
+                  <span>Hugging Face</span>
+                  <ExternalLink className="h-3.5 w-3.5 text-slate-400" />
+                </a>
+                <a
+                  href={SITE_CONFIG.datasetGithubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-[#0F172A] shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:bg-slate-50 hover:shadow-md active:scale-[0.98]"
+                >
+                  <img src="/github-logo.svg" alt="" className="h-4 w-4" />
+                  <span>GitHub</span>
                   <ExternalLink className="h-3.5 w-3.5 text-slate-400" />
                 </a>
               </div>

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ExternalLink, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { SITE_CONFIG } from '../config/site';
 
 export function Navbar() {
@@ -33,7 +33,7 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden items-center gap-2.5 md:flex">
+        <nav className="hidden items-center md:flex">
           <Link
             to="/dataset"
             className={`inline-flex h-9 items-center rounded-lg border px-3.5 text-sm font-medium transition-all ${
@@ -44,29 +44,6 @@ export function Navbar() {
           >
             Dataset Explorer
           </Link>
-
-          <div className="mx-0.5 h-5 w-px bg-slate-200" />
-
-          <a
-            href={SITE_CONFIG.huggingfaceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            title="Hugging Face Dataset"
-            aria-label="Hugging Face Dataset"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white transition-all hover:-translate-y-0.5 hover:border-slate-300 hover:bg-slate-50 hover:shadow-xs"
-          >
-            <img src="/hf-logo.svg" alt="Hugging Face" className="h-5 w-5" />
-          </a>
-          <a
-            href={SITE_CONFIG.datasetGithubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            title="Dataset GitHub Repository"
-            aria-label="Dataset GitHub Repository"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white transition-all hover:-translate-y-0.5 hover:border-slate-300 hover:bg-slate-50 hover:shadow-xs"
-          >
-            <img src="/github-logo.svg" alt="GitHub" className="h-4.5 w-4.5" />
-          </a>
         </nav>
 
         {/* Mobile menu toggle */}
@@ -93,24 +70,6 @@ export function Navbar() {
             >
               Dataset Explorer
             </Link>
-            <a
-              href={SITE_CONFIG.huggingfaceUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-between rounded-lg px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50"
-            >
-              Hugging Face Dataset
-              <ExternalLink className="h-4 w-4 text-slate-400" />
-            </a>
-            <a
-              href={SITE_CONFIG.datasetGithubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-between rounded-lg px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50"
-            >
-              Dataset GitHub
-              <ExternalLink className="h-4 w-4 text-slate-400" />
-            </a>
           </div>
         </div>
       )}
