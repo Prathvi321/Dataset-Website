@@ -144,4 +144,17 @@ export const MACHINES_OVERVIEW: MachineFallbackInfo[] = [
     defaultGlbPath: 'machines/machine_006_hand_drill/HD48-Motion.glb',
     animatedGlbPath: 'machines/machine_006_hand_drill/HD48-Motion.glb',
   },
+  {
+    id: 'machine_007_ratchet_wrench_head',
+    code: 'RW24',
+    name: '24-Tooth Ratchet Wrench Head',
+    folder: 'machines/machine_007_ratchet_wrench_head',
+    category: 'Pawl-and-Ratchet Indexing Mechanism',
+    summary:
+      'Reversible 24-tooth ratchet wrench head with forged housing, spring-loaded pawl, square drive insert, and witness arrow indexing.',
+    kinematics: '8-second cyclic pawl-and-ratchet indexing advancing 4 teeth per cycle',
+    materials: '4140 Chrome-Moly Steel, 6150 Spring Steel, 1075 Carbon Steel',
+    defaultGlbPath: 'machines/machine_007_ratchet_wrench_head/RW24-Motion.glb',
+    animatedGlbPath: 'machines/machine_007_ratchet_wrench_head/RW24-Motion.glb',
+  },
 ];

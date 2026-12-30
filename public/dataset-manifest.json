@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-28T13:19:58.611835+00:00",
+  "generated_at": "2026-12-30T06:34:32.741917+00:00",
   "summary": {
-    "machines": 7,
-    "total_files": 1177,
-    "total_size": 382193363,
+    "machines": 8,
+    "total_files": 1292,
+    "total_size": 410562213,
     "formats": {
       ".png": {
-        "count": 340,
-        "size": 202424853
+        "count": 389,
+        "size": 224566607
       },
       ".step": {
-        "count": 241,
-        "size": 46529668
+        "count": 254,
+        "size": 47776832
       },
       ".json": {
-        "count": 208,
-        "size": 2302146
+        "count": 236,
+        "size": 2364878
       },
       ".glb": {
-        "count": 103,
-        "size": 74760916
+        "count": 104,
+        "size": 78020816
       },
       ".svg": {
         "count": 102,
         "size": 1031477
       },
       ".py": {
-        "count": 85,
-        "size": 278262
+        "count": 99,
+        "size": 324464
       },
       ".jsonl": {
-        "count": 41,
-        "size": 1200350
+        "count": 46,
+        "size": 1259799
       },
       ".csv": {
-        "count": 22,
-        "size": 5568667
+        "count": 23,
+        "size": 5575388
       },
       ".md": {
-        "count": 8,
-        "size": 68144
+        "count": 9,
+        "size": 75512
       },
       ".pdf": {
-        "count": 8,
-        "size": 28302109
+        "count": 9,
+        "size": 29826166
       },
       "(no ext)": {
-        "count": 7,
-        "size": 132132
+        "count": 8,
+        "size": 144740
       },
       ".cpp": {
-        "count": 5,
-        "size": 4475
+        "count": 6,
+        "size": 5370
       },
       ".npz": {
         "count": 4,
@@ -239,6 +239,26 @@
         "research/HD48/HD48-Research.pdf",
         "research/HD48/sources.json"
       ]
+    },
+    {
+      "id": "machine_007_ratchet_wrench_head",
+      "code": "RW24",
+      "name": "Ratchet wrench head",
+      "description": "Open `machines/machine_007_ratchet_wrench_head/RW24-Motion.glb` and play the eight-second clip. The witness arrow on the drive insert advances four teeth. For the internal motion, compare the working, climb, clear and seating images in `renders`. See `research/RW24-Research.pdf` for an illustrated part key, section diagrams, motion curves, worked calculations, verification and sources.",
+      "part_count": 13,
+      "total_parts": 23,
+      "glb_paths": [
+        "machines/machine_007_ratchet_wrench_head/RW24-Motion.glb"
+      ],
+      "animated_glb_paths": [
+        "machines/machine_007_ratchet_wrench_head/RW24-Motion.glb"
+      ],
+      "research_files": [
+        "research/RW24/RW24-Research.pdf",
+        "research/RW24/equations.json",
+        "research/RW24/sensitivity.json",
+        "research/RW24/sources.json"
+      ]
     }
   ],
   "tree": [
@@ -246,7 +266,7 @@
       "path": "machines",
       "name": "machines",
       "type": "directory",
-      "size": 180618295,
+      "size": 198297492,
       "ext": "",
       "children": [
         {
@@ -3737,6 +3757,357 @@
               "ext": "(no ext)"
             }
           ]
+        },
+        {
+          "path": "machines/machine_007_ratchet_wrench_head",
+          "name": "machine_007_ratchet_wrench_head",
+          "type": "directory",
+          "size": 17679197,
+          "ext": "",
+          "children": [
+            {
+              "path": "machines/machine_007_ratchet_wrench_head/depth",
+              "name": "depth",
+              "type": "directory",
+              "size": 364582,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/depth/assembly.png",
+                  "name": "assembly.png",
+                  "type": "file",
+                  "size": 51703,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/depth/clear.png",
+                  "name": "clear.png",
+                  "type": "file",
+                  "size": 15702,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/depth/climb.png",
+                  "name": "climb.png",
+                  "type": "file",
+                  "size": 20105,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/depth/detents.png",
+                  "name": "detents.png",
+                  "type": "file",
+                  "size": 16719,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/depth/drive_end.png",
+                  "name": "drive_end.png",
+                  "type": "file",
+                  "size": 46170,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/depth/exploded_view.png",
+                  "name": "exploded_view.png",
+                  "type": "file",
+                  "size": 44666,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/depth/open_head.png",
+                  "name": "open_head.png",
+                  "type": "file",
+                  "size": 70323,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/depth/seating.png",
+                  "name": "seating.png",
+                  "type": "file",
+                  "size": 17990,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/depth/side.png",
+                  "name": "side.png",
+                  "type": "file",
+                  "size": 23021,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/depth/top.png",
+                  "name": "top.png",
+                  "type": "file",
+                  "size": 10391,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/depth/underside.png",
+                  "name": "underside.png",
+                  "type": "file",
+                  "size": 28234,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/depth/working.png",
+                  "name": "working.png",
+                  "type": "file",
+                  "size": 19558,
+                  "ext": ".png"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_007_ratchet_wrench_head/masks",
+              "name": "masks",
+              "type": "directory",
+              "size": 69717,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/masks/assembly.png",
+                  "name": "assembly.png",
+                  "type": "file",
+                  "size": 5982,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/masks/clear.png",
+                  "name": "clear.png",
+                  "type": "file",
+                  "size": 6506,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/masks/climb.png",
+                  "name": "climb.png",
+                  "type": "file",
+                  "size": 7564,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/masks/detents.png",
+                  "name": "detents.png",
+                  "type": "file",
+                  "size": 3759,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/masks/drive_end.png",
+                  "name": "drive_end.png",
+                  "type": "file",
+                  "size": 5102,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/masks/exploded_view.png",
+                  "name": "exploded_view.png",
+                  "type": "file",
+                  "size": 7382,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/masks/open_head.png",
+                  "name": "open_head.png",
+                  "type": "file",
+                  "size": 6276,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/masks/seating.png",
+                  "name": "seating.png",
+                  "type": "file",
+                  "size": 6862,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/masks/side.png",
+                  "name": "side.png",
+                  "type": "file",
+                  "size": 1943,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/masks/top.png",
+                  "name": "top.png",
+                  "type": "file",
+                  "size": 6910,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/masks/underside.png",
+                  "name": "underside.png",
+                  "type": "file",
+                  "size": 3816,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/masks/working.png",
+                  "name": "working.png",
+                  "type": "file",
+                  "size": 7615,
+                  "ext": ".png"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_007_ratchet_wrench_head/renders",
+              "name": "renders",
+              "type": "directory",
+              "size": 13940675,
+              "ext": "",
+              "children": [
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/renders/assembly.png",
+                  "name": "assembly.png",
+                  "type": "file",
+                  "size": 927130,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/renders/clear.png",
+                  "name": "clear.png",
+                  "type": "file",
+                  "size": 1654143,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/renders/climb.png",
+                  "name": "climb.png",
+                  "type": "file",
+                  "size": 1667182,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/renders/detents.png",
+                  "name": "detents.png",
+                  "type": "file",
+                  "size": 599593,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/renders/drive_end.png",
+                  "name": "drive_end.png",
+                  "type": "file",
+                  "size": 1233369,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/renders/exploded_view.png",
+                  "name": "exploded_view.png",
+                  "type": "file",
+                  "size": 822737,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/renders/open_head.png",
+                  "name": "open_head.png",
+                  "type": "file",
+                  "size": 1270446,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/renders/seating.png",
+                  "name": "seating.png",
+                  "type": "file",
+                  "size": 1655547,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/renders/side.png",
+                  "name": "side.png",
+                  "type": "file",
+                  "size": 677351,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/renders/top.png",
+                  "name": "top.png",
+                  "type": "file",
+                  "size": 854695,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/renders/underside.png",
+                  "name": "underside.png",
+                  "type": "file",
+                  "size": 910414,
+                  "ext": ".png"
+                },
+                {
+                  "path": "machines/machine_007_ratchet_wrench_head/renders/working.png",
+                  "name": "working.png",
+                  "type": "file",
+                  "size": 1668068,
+                  "ext": ".png"
+                }
+              ]
+            },
+            {
+              "path": "machines/machine_007_ratchet_wrench_head/cameras.json",
+              "name": "cameras.json",
+              "type": "file",
+              "size": 9732,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_007_ratchet_wrench_head/instances.jsonl",
+              "name": "instances.jsonl",
+              "type": "file",
+              "size": 4328,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "machines/machine_007_ratchet_wrench_head/machine_metadata.json",
+              "name": "machine_metadata.json",
+              "type": "file",
+              "size": 2030,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_007_ratchet_wrench_head/manifest.json",
+              "name": "manifest.json",
+              "type": "file",
+              "size": 1095,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_007_ratchet_wrench_head/physics.json",
+              "name": "physics.json",
+              "type": "file",
+              "size": 1511,
+              "ext": ".json"
+            },
+            {
+              "path": "machines/machine_007_ratchet_wrench_head/README.md",
+              "name": "README.md",
+              "type": "file",
+              "size": 7114,
+              "ext": ".md"
+            },
+            {
+              "path": "machines/machine_007_ratchet_wrench_head/RW24-Motion.glb",
+              "name": "RW24-Motion.glb",
+              "type": "file",
+              "size": 3259900,
+              "ext": ".glb"
+            },
+            {
+              "path": "machines/machine_007_ratchet_wrench_head/scenarios.csv",
+              "name": "scenarios.csv",
+              "type": "file",
+              "size": 5905,
+              "ext": ".csv"
+            },
+            {
+              "path": "machines/machine_007_ratchet_wrench_head/SHA256SUMS",
+              "name": "SHA256SUMS",
+              "type": "file",
+              "size": 12608,
+              "ext": "(no ext)"
+            }
+          ]
         }
       ]
     },
@@ -3744,7 +4115,7 @@
       "path": "parts_library",
       "name": "parts_library",
       "type": "directory",
-      "size": 147652943,
+      "size": 156681269,
       "ext": "",
       "children": [
         {
@@ -6292,6 +6663,396 @@
           ]
         },
         {
+          "path": "parts_library/rw24_p01_housing",
+          "name": "rw24_p01_housing",
+          "type": "directory",
+          "size": 631287,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p01_housing/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 517159,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p01_housing/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 112609,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p01_housing/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1519,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/rw24_p02_inspection_cover",
+          "name": "rw24_p02_inspection_cover",
+          "type": "directory",
+          "size": 676293,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p02_inspection_cover/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 505624,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p02_inspection_cover/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 169461,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p02_inspection_cover/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1208,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/rw24_p03_journal_bush",
+          "name": "rw24_p03_journal_bush",
+          "type": "directory",
+          "size": 604480,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p03_journal_bush/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 594151,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p03_journal_bush/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9344,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p03_journal_bush/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 985,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/rw24_p04_thrust_washer",
+          "name": "rw24_p04_thrust_washer",
+          "type": "directory",
+          "size": 494041,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p04_thrust_washer/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 483723,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p04_thrust_washer/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 9358,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p04_thrust_washer/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 960,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/rw24_p05_ratchet_wheel",
+          "name": "rw24_p05_ratchet_wheel",
+          "type": "directory",
+          "size": 1485183,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p05_ratchet_wheel/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 920834,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p05_ratchet_wheel/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 563030,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p05_ratchet_wheel/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1319,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/rw24_p06_sliding_pawl",
+          "name": "rw24_p06_sliding_pawl",
+          "type": "directory",
+          "size": 853627,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p06_sliding_pawl/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 808752,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p06_sliding_pawl/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 43678,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p06_sliding_pawl/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1197,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/rw24_p07_return_spring",
+          "name": "rw24_p07_return_spring",
+          "type": "directory",
+          "size": 577147,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p07_return_spring/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 462811,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p07_return_spring/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 113278,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p07_return_spring/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1058,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/rw24_p08_spring_seat",
+          "name": "rw24_p08_spring_seat",
+          "type": "directory",
+          "size": 560649,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p08_spring_seat/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 544272,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p08_spring_seat/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 15454,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p08_spring_seat/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 923,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/rw24_p09_drive_insert",
+          "name": "rw24_p09_drive_insert",
+          "type": "directory",
+          "size": 613780,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p09_drive_insert/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 536137,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p09_drive_insert/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 76351,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p09_drive_insert/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1292,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/rw24_p10_detent_ball",
+          "name": "rw24_p10_detent_ball",
+          "type": "directory",
+          "size": 681954,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p10_detent_ball/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 678884,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p10_detent_ball/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 2125,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p10_detent_ball/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 945,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/rw24_p11_detent_pad",
+          "name": "rw24_p11_detent_pad",
+          "type": "directory",
+          "size": 614625,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p11_detent_pad/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 608020,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p11_detent_pad/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 5698,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p11_detent_pad/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 907,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/rw24_p12_detent_spring",
+          "name": "rw24_p12_detent_spring",
+          "type": "directory",
+          "size": 643536,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p12_detent_spring/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 547108,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p12_detent_spring/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 95407,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p12_detent_spring/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1021,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
+          "path": "parts_library/rw24_p13_cover_screw",
+          "name": "rw24_p13_cover_screw",
+          "type": "directory",
+          "size": 591724,
+          "ext": "",
+          "children": [
+            {
+              "path": "parts_library/rw24_p13_cover_screw/iso.png",
+              "name": "iso.png",
+              "type": "file",
+              "size": 559305,
+              "ext": ".png"
+            },
+            {
+              "path": "parts_library/rw24_p13_cover_screw/model.step",
+              "name": "model.step",
+              "type": "file",
+              "size": 31371,
+              "ext": ".step"
+            },
+            {
+              "path": "parts_library/rw24_p13_cover_screw/part_base.json",
+              "name": "part_base.json",
+              "type": "file",
+              "size": 1048,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
           "path": "parts_library/sc50_p01_bearing_frame",
           "name": "sc50_p01_bearing_frame",
           "type": "directory",
@@ -8269,7 +9030,7 @@
       "path": "research",
       "name": "research",
       "type": "directory",
-      "size": 31540789,
+      "size": 33075598,
       "ext": "",
       "children": [
         {
@@ -8407,6 +9168,43 @@
           ]
         },
         {
+          "path": "research/RW24",
+          "name": "RW24",
+          "type": "directory",
+          "size": 1534809,
+          "ext": "",
+          "children": [
+            {
+              "path": "research/RW24/equations.json",
+              "name": "equations.json",
+              "type": "file",
+              "size": 4931,
+              "ext": ".json"
+            },
+            {
+              "path": "research/RW24/RW24-Research.pdf",
+              "name": "RW24-Research.pdf",
+              "type": "file",
+              "size": 1524057,
+              "ext": ".pdf"
+            },
+            {
+              "path": "research/RW24/sensitivity.json",
+              "name": "sensitivity.json",
+              "type": "file",
+              "size": 1665,
+              "ext": ".json"
+            },
+            {
+              "path": "research/RW24/sources.json",
+              "name": "sources.json",
+              "type": "file",
+              "size": 4156,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
           "path": "research/SC50",
           "name": "SC50",
           "type": "directory",
@@ -8514,7 +9312,7 @@
       "path": "tools",
       "name": "tools",
       "type": "directory",
-      "size": 282737,
+      "size": 329834,
       "ext": "",
       "children": [
         {
@@ -8961,6 +9759,129 @@
           ]
         },
         {
+          "path": "tools/RW24",
+          "name": "RW24",
+          "type": "directory",
+          "size": 47097,
+          "ext": "",
+          "children": [
+            {
+              "path": "tools/RW24/vision",
+              "name": "vision",
+              "type": "directory",
+              "size": 8488,
+              "ext": "",
+              "children": [
+                {
+                  "path": "tools/RW24/vision/labels.py",
+                  "name": "labels.py",
+                  "type": "file",
+                  "size": 2099,
+                  "ext": ".py"
+                },
+                {
+                  "path": "tools/RW24/vision/mask.cpp",
+                  "name": "mask.cpp",
+                  "type": "file",
+                  "size": 895,
+                  "ext": ".cpp"
+                },
+                {
+                  "path": "tools/RW24/vision/render.py",
+                  "name": "render.py",
+                  "type": "file",
+                  "size": 5494,
+                  "ext": ".py"
+                }
+              ]
+            },
+            {
+              "path": "tools/RW24/build_cad.py",
+              "name": "build_cad.py",
+              "type": "file",
+              "size": 4820,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/RW24/export_cad.py",
+              "name": "export_cad.py",
+              "type": "file",
+              "size": 1349,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/RW24/export_glb.py",
+              "name": "export_glb.py",
+              "type": "file",
+              "size": 6586,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/RW24/kinematics.py",
+              "name": "kinematics.py",
+              "type": "file",
+              "size": 1833,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/RW24/load_training.py",
+              "name": "load_training.py",
+              "type": "file",
+              "size": 3231,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/RW24/physics.py",
+              "name": "physics.py",
+              "type": "file",
+              "size": 4596,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/RW24/tooth_form.py",
+              "name": "tooth_form.py",
+              "type": "file",
+              "size": 458,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/RW24/verify_animation.py",
+              "name": "verify_animation.py",
+              "type": "file",
+              "size": 2184,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/RW24/verify_contact.py",
+              "name": "verify_contact.py",
+              "type": "file",
+              "size": 1092,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/RW24/verify_geometry.py",
+              "name": "verify_geometry.py",
+              "type": "file",
+              "size": 4804,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/RW24/verify_step.py",
+              "name": "verify_step.py",
+              "type": "file",
+              "size": 3036,
+              "ext": ".py"
+            },
+            {
+              "path": "tools/RW24/verify_sweep.py",
+              "name": "verify_sweep.py",
+              "type": "file",
+              "size": 4620,
+              "ext": ".py"
+            }
+          ]
+        },
+        {
           "path": "tools/SC50",
           "name": "SC50",
           "type": "directory",
@@ -9261,7 +10182,7 @@
       "path": "training",
       "name": "training",
       "type": "directory",
-      "size": 21075611,
+      "size": 21126704,
       "ext": "",
       "children": [
         {
@@ -9448,6 +10369,43 @@
           ]
         },
         {
+          "path": "training/RW24",
+          "name": "RW24",
+          "type": "directory",
+          "size": 51093,
+          "ext": "",
+          "children": [
+            {
+              "path": "training/RW24/assembly_sequence.jsonl",
+              "name": "assembly_sequence.jsonl",
+              "type": "file",
+              "size": 1792,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/RW24/failure_hypotheses.jsonl",
+              "name": "failure_hypotheses.jsonl",
+              "type": "file",
+              "size": 3081,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/RW24/questions.jsonl",
+              "name": "questions.jsonl",
+              "type": "file",
+              "size": 39411,
+              "ext": ".jsonl"
+            },
+            {
+              "path": "training/RW24/relationships.jsonl",
+              "name": "relationships.jsonl",
+              "type": "file",
+              "size": 6809,
+              "ext": ".jsonl"
+            }
+          ]
+        },
+        {
           "path": "training/SC50",
           "name": "SC50",
           "type": "directory",
@@ -9625,7 +10583,7 @@
       "path": "validation",
       "name": "validation",
       "type": "directory",
-      "size": 947813,
+      "size": 970545,
       "ext": "",
       "children": [
         {
@@ -9884,6 +10842,71 @@
           ]
         },
         {
+          "path": "validation/RW24",
+          "name": "RW24",
+          "type": "directory",
+          "size": 22732,
+          "ext": "",
+          "children": [
+            {
+              "path": "validation/RW24/animation.json",
+              "name": "animation.json",
+              "type": "file",
+              "size": 773,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/RW24/contact.json",
+              "name": "contact.json",
+              "type": "file",
+              "size": 3218,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/RW24/geometry.json",
+              "name": "geometry.json",
+              "type": "file",
+              "size": 8448,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/RW24/interference.json",
+              "name": "interference.json",
+              "type": "file",
+              "size": 304,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/RW24/physics_checks.json",
+              "name": "physics_checks.json",
+              "type": "file",
+              "size": 229,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/RW24/solid_properties.json",
+              "name": "solid_properties.json",
+              "type": "file",
+              "size": 7799,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/RW24/sweep.json",
+              "name": "sweep.json",
+              "type": "file",
+              "size": 841,
+              "ext": ".json"
+            },
+            {
+              "path": "validation/RW24/vision.json",
+              "name": "vision.json",
+              "type": "file",
+              "size": 1120,
+              "ext": ".json"
+            }
+          ]
+        },
+        {
           "path": "validation/SC50",
           "name": "SC50",
           "type": "directory",
@@ -10061,7 +11084,7 @@
       "path": "bom.csv",
       "name": "bom.csv",
       "type": "file",
-      "size": 21366,
+      "size": 22182,
       "ext": ".csv"
     },
     {
@@ -10075,21 +11098,21 @@
       "path": "materials_library.json",
       "name": "materials_library.json",
       "type": "file",
-      "size": 9136,
+      "size": 9634,
       "ext": ".json"
     },
     {
       "path": "parts.jsonl",
       "name": "parts.jsonl",
       "type": "file",
-      "size": 41532,
+      "size": 45560,
       "ext": ".jsonl"
     },
     {
       "path": "README.md",
       "name": "README.md",
       "type": "file",
-      "size": 2881,
+      "size": 3135,
       "ext": ".md"
     }
   ],
