@@ -167,4 +167,17 @@ export const MACHINES_OVERVIEW: MachineFallbackInfo[] = [
     defaultGlbPath: 'machines/machine_007_ratchet_wrench_head/RW24-Motion.glb',
     animatedGlbPath: 'machines/machine_007_ratchet_wrench_head/RW24-Motion.glb',
   },
+  {
+    id: 'HT02',
+    code: 'HT02',
+    name: 'Manual Hand Tools & Fasteners Pack — 102 CAD Assemblies',
+    folder: 'machines/HT02',
+    category: '102 Hand Tool & Fastener Assemblies',
+    summary:
+      'Comprehensive 102-assembly collection of manual hand tools, pliers, spanners, ratchets, hammers, clamps, and precision fasteners (180 unique parts).',
+    kinematics: 'Multi-axis articulated jaws, pivots, ratchets, and screw linkages',
+    materials: 'Cr-V Tool Steel, 1045 Carbon Steel, Ductile Cast Iron, Elastomer Grips',
+    defaultGlbPath: 'machines/HT02/machine_036_combination_pliers/assembly_full.glb',
+    animatedGlbPath: 'machines/HT02/machine_036_combination_pliers/assembly_full.glb',
+  },
 ];

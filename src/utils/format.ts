@@ -46,7 +46,7 @@ export function getInspectorKind(extOrPath: string): InspectorKind {
   return 'unsupported';
 }
 
-export type MachineCode = 'BV100' | 'EGP20' | 'GD04-R2' | 'GD04-R3' | 'SC50' | 'TC60' | 'HD48' | 'RW24';
+export type MachineCode = 'BV100' | 'EGP20' | 'GD04-R2' | 'GD04-R3' | 'SC50' | 'TC60' | 'HD48' | 'RW24' | 'HT02';
 
 export function matchesMachineFilter(filePath: string, machineCode: string): boolean {
   if (!machineCode || machineCode === 'ALL') return true;
@@ -73,5 +73,16 @@ export function matchesMachineFilter(filePath: string, machineCode: string): boo
   if (codeUpper === 'TC60' && upper.includes('MACHINE_005_TOGGLE_CLAMP')) return true;
   if (codeUpper === 'HD48' && upper.includes('MACHINE_006_HAND_DRILL')) return true;
   if (codeUpper === 'RW24' && (upper.includes('MACHINE_007_RATCHET_WRENCH_HEAD') || upper.includes('RW24_'))) return true;
+  if (
+    codeUpper === 'HT02' &&
+    (upper.includes('MACHINES/HT02/') ||
+      upper.includes('PARTS_LIBRARY/HT02_') ||
+      upper.includes('RESEARCH/HT02/') ||
+      upper.includes('TOOLS/HT02/') ||
+      upper.includes('TRAINING/HT02/') ||
+      upper.includes('VALIDATION/HT02/'))
+  ) {
+    return true;
+  }
   return false;
 }

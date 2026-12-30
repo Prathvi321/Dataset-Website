@@ -11,14 +11,14 @@
 Public 3D datasets (Thingiverse, GrabCAD, Objaverse, ABC) typically consist of unlabelled or scraped meshes with inconsistent scales, missing part relationships, and no verified engineering physics. The **Mechanical Intelligence CAD Dataset** is built from scratch in a unified **Stage-5 relational architecture** combining:
 - **Geometry:** Exact `.step` B-Rep solids, watertight Z-up `.glb` assemblies (full, exploded, cutaway, and animated motion clips), procedural CadQuery `.py` scripts, 1024x1024 `.png` renders, `.svg` orthographic drawings, depth maps, and instance masks.
 - **Physics & Kinematics:** Joint/interaction graphs, degrees of freedom, SI-unit LaTeX equations (`equations.json`), and Python verification scripts.
-- **Material Science:** `materials_library.json` (23 engineering materials with SI density, yield strength, Young's modulus, failure modes, and trade-offs).
+- **Material Science:** `materials_library.json` (46 engineering materials with SI density, yield strength, Young's modulus, failure modes, and trade-offs).
 - **Multimodal ML Supervision:** `training/*.jsonl` (questions, assembly sequences, failure hypotheses, relationships, pose targets, visibility), `coco_instances.json`, and `surface_pairs.npz` point clouds.
 
 ## 2. Dataset Statistics (Current)
-- **Machine Entries:** 8 entries across 7 distinct mechanical families
-- **Total Files:** 1,292 files (~392 MB uncompressed)
-- **Unique Parts Library (`parts_library/`):** 122 canonical part folders
-- **Materials (`materials_library.json`):** 23 materials
+- **Machine Entries:** 9 entries (8 standalone machines + HT02 102-assembly pack = 110 CAD assemblies)
+- **Total Files:** 4,191 files (~630 MB uncompressed)
+- **Unique Parts Library (`parts_library/`):** 302 canonical part folders
+- **Materials (`materials_library.json`):** 46 materials
 - **Supported Formats:** `.step`, `.glb`, `.py`, `.cpp`, `.json`, `.jsonl`, `.csv`, `.png`, `.svg`, `.mp4`, `.pdf`, `.npz`, `.md`
 
 ## 3. Machine Catalog
@@ -30,6 +30,7 @@ Public 3D datasets (Thingiverse, GrabCAD, Objaverse, ABC) typically consist of u
 6. **TC60 (`machines/machine_005_toggle_clamp`)** — Vertical Hold-Down Toggle Clamp. 17 unique parts, 30 instances. Over-center 4-bar toggle linkage with `TC60-Motion.glb`, `TC60-Cutaway.glb`, and 8 section GLBs.
 7. **HD48 (`machines/machine_006_hand_drill`)** — Manual Hand Drill. 19 unique parts, 20 instances. Bevel-gear drive train and chuck assembly with `HD48-Motion.glb`.
 8. **RW24 (`machines/machine_007_ratchet_wrench_head`)** — Ratchet Wrench Head. 13 unique parts, 23 instances. 24-tooth ratchet wheel with spring-biased sliding pawl and `RW24-Motion.glb`.
+9. **HT02 (`machines/HT02/`)** — Manual Hand Tools & Fasteners Pack. 102 CAD assemblies, 180 unique parts, 218 instances. Includes pliers, spanners, ratchets, hammers, clamps, and fasteners.
 
 ## 4. Frequently Asked Questions
 - **Can users view 3D models without downloading?** Yes. https://cad-dataset.netlify.app/dataset renders `.glb` models (including animations), `.png`/`.svg` images, `.mp4` videos, `.pdf` research papers, and `.py`/`.json`/`.step` code directly in the browser without download buttons.

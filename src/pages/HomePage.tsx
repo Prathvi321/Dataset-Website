@@ -154,7 +154,7 @@ export function HomePage() {
                   <strong className="font-semibold text-[#0F172A]">B-Rep geometry</strong>,{' '}
                   <strong className="font-semibold text-[#0F172A]">kinematic physics</strong>, and{' '}
                   <strong className="font-semibold text-[#0F172A]">material science</strong> across
-                  eight industrial mechanical assemblies.
+                  110 mechanical assemblies (8 standalone machines + HT02 102-tool pack).
                 </p>
               </div>
 
@@ -347,7 +347,7 @@ export function HomePage() {
                 Stage-5 Assemblies
               </span>
               <h2 className="text-2xl font-bold tracking-tight text-[#0F172A]">
-                8 Included Mechanical Assemblies
+                9 Included Mechanical Entries (110 Assemblies)
               </h2>
             </div>
             <Link

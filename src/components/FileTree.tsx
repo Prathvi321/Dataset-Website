@@ -33,7 +33,7 @@ interface FileTreeProps {
   availableExtensions: string[];
 }
 
-const MACHINE_FILTERS = ['ALL', 'BV100', 'EGP20', 'GD04-R2', 'GD04-R3', 'SC50', 'TC60', 'HD48', 'RW24'];
+const MACHINE_FILTERS = ['ALL', 'BV100', 'EGP20', 'GD04-R2', 'GD04-R3', 'SC50', 'TC60', 'HD48', 'RW24', 'HT02'];
 
 function renderFileIcon(name: string) {
   const kind = getInspectorKind(name);
