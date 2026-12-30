@@ -50,6 +50,13 @@ export function DatasetPage() {
     setMachineFilter(paramMachine);
   }, [searchParams]);
 
+  // Dynamic page title for SEO & browser tabs
+  useEffect(() => {
+    const label =
+      machineFilter && machineFilter !== 'ALL' ? `${machineFilter} · ` : '';
+    document.title = `${label}Dataset Explorer | Mechanical Intelligence CAD Dataset`;
+  }, [machineFilter]);
+
   const allFiles = useMemo(
     () => (manifest ? flattenFiles(manifest.file_tree) : []),
     [manifest]

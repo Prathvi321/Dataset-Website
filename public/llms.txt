@@ -1,0 +1,32 @@
+# Mechanical Intelligence CAD Dataset
+
+> A 100% original, legally clean, Stage-5 relational multi-modal CAD dataset uniting exact B-Rep geometry (.STEP, .GLB, CadQuery Python), SI-unit physics and kinematics, and material science across 8 mechanical assembly entries (7 distinct machine families, 1,292 files, 122 unique parts, 23 materials).
+
+## Key Links
+- **Website & Live 3D Explorer:** https://cad-dataset.netlify.app/
+- **Interactive Dataset Tree:** https://cad-dataset.netlify.app/dataset
+- **Hugging Face Dataset (Download):** https://huggingface.co/datasets/Prathvi892/mechanical-cad-dataset
+- **GitHub Dataset Repository:** https://github.com/Prathvi321/Dataset
+- **GitHub Website Repository:** https://github.com/Prathvi321/Dataset-Website
+- **Full AI-Readable Documentation:** https://cad-dataset.netlify.app/llms-full.txt
+
+## Core Value (The Engineering Triad)
+1. **3D CAD Geometry:** Exact ISO-10303-21 B-Rep solids (`.step`), watertight Z-up millimeter-scale glTF 2.0 meshes (`.glb`, including animated motion clips), procedural CadQuery Python scripts (`.py`), multi-view renders (`.png`), orthographic technical drawings (`.svg`), depth maps, and instance segmentation masks.
+2. **Physics & Kinematics:** Degrees of freedom (DoF), part-to-part interaction graphs, LaTeX governing equations in strict SI units, and Python-verified worked calculations.
+3. **Material Science:** Industry-standard material grades, SI mechanical properties (density, yield strength, Young's modulus), failure modes prevented, and engineering trade-offs.
+
+## Included Mechanical Assemblies
+- **BV100 (`machine_001_bench_vise`):** Manual Bench Vise (16 unique parts, 23 installed instances)
+- **EGP20 (`machine_002_external_gear_pump`):** External Spur Gear Pump (12 unique parts, 23 instances, animated `gear_motion.glb`)
+- **GD04-R2 (`machine_003_geneva_drive`):** Four-Slot External Geneva Drive Rev 2 (14 unique parts, 21 instances, animated `GD04-Motion.glb`)
+- **GD04-R3 (`machine_003_geneva_drive_r3`):** Four-Slot External Geneva Drive Rev 3 (14 unique parts, 21 instances, clearance sweep & STEP contact checks)
+- **SC50 (`machine_004_piston_crank`):** Single-Cylinder Piston Crank (17 unique parts, 28 instances, animated `SC50-Motion.glb` & cutaway)
+- **TC60 (`machine_005_toggle_clamp`):** Vertical Hold-Down Toggle Clamp (17 unique parts, 30 instances, animated `TC60-Motion.glb`)
+- **HD48 (`machine_006_hand_drill`):** Manual Hand Drill (19 unique parts, 20 instances, animated `HD48-Motion.glb`)
+- **RW24 (`machine_007_ratchet_wrench_head`):** 24-Tooth Ratchet Wrench Head (13 unique parts, 23 instances, animated `RW24-Motion.glb`)
+
+## Target AI & Engineering Applications
+- **Text-to-CAD & Parametric Code LLMs:** Prompt-to-CadQuery Python & B-Rep `.STEP` synthesis.
+- **Robotics & Embodied AI:** Articulated mechanism simulation in NVIDIA Isaac Sim and MuJoCo.
+- **3D GenAI, VLMs & World Models:** Multi-view renders, depth maps, segmentation masks, and STEM reasoning Q&A.
+- **Manufacturing & DFM AI:** Bill of materials (`bom.csv`), clearances, material selection, and failure-mode analysis.

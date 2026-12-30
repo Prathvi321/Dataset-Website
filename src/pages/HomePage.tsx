@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -129,6 +130,11 @@ function renderComparisonCell(val: boolean | string) {
 
 export function HomePage() {
   const { manifest } = useManifest();
+
+  useEffect(() => {
+    document.title =
+      'Mechanical Intelligence CAD Dataset | 3D CAD, Physics & Material AI Benchmark';
+  }, []);
 
   return (
     <div className="bg-[#F8FAFC]">

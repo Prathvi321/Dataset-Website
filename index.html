@@ -4,11 +4,134 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/mategraph-logo.svg" />
-    <title>Mechanical Intelligence CAD Dataset</title>
+    <title>Mechanical Intelligence CAD Dataset | 3D CAD, Physics &amp; Material AI Benchmark</title>
     <meta
       name="description"
-      content="Multi-modal engineering CAD dataset uniting B-Rep geometry, kinematics/physics, and material science across six production-grade mechanical assemblies."
+      content="100% original, legally clean Stage-5 multi-modal CAD dataset uniting B-Rep .STEP/.GLB geometry, CadQuery Python scripts, SI-unit kinematics/physics, and material science across 8 mechanical assemblies (1,292 files)."
     />
+    <meta
+      name="keywords"
+      content="CAD dataset, Text-to-CAD dataset, 3D mechanical assemblies, STEP dataset, GLB dataset, CadQuery Python dataset, robotics simulation dataset, Embodied AI, Isaac Sim, MuJoCo, mechanical intelligence, Hugging Face CAD dataset"
+    />
+    <meta name="author" content="Prathvi892 / Mechanical Intelligence CAD Dataset" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://cad-dataset.netlify.app/" />
+    <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://cad-dataset.netlify.app/llms.txt" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mechanical Intelligence CAD Dataset" />
+    <meta property="og:title" content="Mechanical Intelligence CAD Dataset — B-Rep CAD, Physics &amp; Material AI" />
+    <meta
+      property="og:description"
+      content="Explore 8 production-grade mechanical assemblies (BV100, EGP20, GD04-R2, GD04-R3, SC50, TC60, HD48, RW24) with interactive Three.js 3D models, CadQuery scripts, SI-unit physics, and material science."
+    />
+    <meta property="og:url" content="https://cad-dataset.netlify.app/" />
+    <meta property="og:image" content="https://cad-dataset.netlify.app/mategraph-logo.svg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mechanical Intelligence CAD Dataset" />
+    <meta
+      name="twitter:description"
+      content="Stage-5 relational CAD dataset uniting .STEP/.GLB geometry, SI-unit kinematics, and material science for Text-to-CAD, Robotics, and 3D GenAI."
+    />
+
+    <!-- Structured Data (Google Dataset Search + GEO / AI Crawlers) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Mechanical Intelligence CAD Dataset",
+            "url": "https://cad-dataset.netlify.app/",
+            "description": "Interactive Three.js 3D CAD viewer and Stage-5 dataset explorer for mechanical intelligence AI training."
+          },
+          {
+            "@type": "Dataset",
+            "name": "Mechanical Intelligence CAD Dataset",
+            "alternateName": "MechIntel CAD Dataset",
+            "description": "100% original, legally clean Stage-5 relational mechanical engineering dataset uniting exact B-Rep CAD (.STEP, .GLB, CadQuery .py), SI-unit physics and kinematics, material science trade-offs, depth/segmentation masks, and multimodal QA across 8 mechanical assembly entries (BV100, EGP20, GD04-R2, GD04-R3, SC50, TC60, HD48, RW24; 1,292 files, 122 unique parts).",
+            "url": "https://cad-dataset.netlify.app/",
+            "sameAs": [
+              "https://huggingface.co/datasets/Prathvi892/mechanical-cad-dataset",
+              "https://github.com/Prathvi321/Dataset"
+            ],
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "isAccessibleForFree": true,
+            "creator": {
+              "@type": "Person",
+              "name": "Prathvi",
+              "url": "https://github.com/Prathvi321"
+            },
+            "keywords": [
+              "CAD dataset",
+              "Text-to-CAD",
+              "Mechanical Engineering",
+              "B-Rep STEP",
+              "glTF GLB",
+              "CadQuery",
+              "Robotics Simulation",
+              "Embodied AI",
+              "Material Science"
+            ],
+            "variableMeasured": [
+              "3D B-Rep CAD Geometry",
+              "Kinematics and Degrees of Freedom",
+              "SI-Unit Physics Equations",
+              "Material Science Properties",
+              "Depth Maps and Instance Segmentation Masks",
+              "Surface Point Clouds"
+            ],
+            "distribution": [
+              {
+                "@type": "DataDownload",
+                "name": "Hugging Face Dataset Repository",
+                "contentUrl": "https://huggingface.co/datasets/Prathvi892/mechanical-cad-dataset",
+                "encodingFormat": "application/octet-stream"
+              },
+              {
+                "@type": "DataDownload",
+                "name": "GitHub Dataset Repository",
+                "contentUrl": "https://github.com/Prathvi321/Dataset",
+                "encodingFormat": "application/octet-stream"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the Mechanical Intelligence CAD Dataset?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It is a 100% original, Stage-5 relational engineering dataset combining exact B-Rep .STEP solids, watertight Z-up .GLB meshes, CadQuery Python scripts, SI-unit physics and kinematics, and material science properties across 8 mechanical assemblies (1,292 files)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How is it better than scraped 3D datasets like Thingiverse, GrabCAD, or Objaverse?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Unlike scraped mesh collections, every assembly is 100% original IP (CC BY 4.0) with consistent millimeter Z-up coordinates, multi-part interaction graphs, Python-verified SI-unit physics, material trade-offs, and depth/segmentation masks."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which AI models and industries is it built for?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It is built for Text-to-CAD and parametric code LLMs, Robotics and Embodied AI (Isaac Sim / MuJoCo), 3D GenAI and World Models, and Manufacturing / Design for Manufacturability (DFM) AI."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
