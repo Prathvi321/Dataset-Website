@@ -4,6 +4,7 @@ import { Navbar } from './components/Navbar';
 import { PageLoader } from './components/PageLoader';
 import { DatasetPage } from './pages/DatasetPage';
 import { HomePage } from './pages/HomePage';
+import { ToolsDatasetPage } from './pages/ToolsDatasetPage';
 
 export function App() {
   return (
@@ -15,6 +16,7 @@ export function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/dataset" element={<DatasetPage />} />
+            <Route path="/tools" element={<ToolsDatasetPage />} />
           </Routes>
         </main>
         <Footer />

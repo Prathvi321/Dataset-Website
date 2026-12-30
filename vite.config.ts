@@ -106,13 +106,16 @@ function createDatasetMiddleware(datasetRepoDir: string) {
 
 function localDatasetPlugin(): Plugin {
   const datasetRepoDir = path.resolve(__dirname, '..', 'dataset-repo');
+  const toolsDatasetRepoDir = path.resolve(__dirname, '..', 'tools-dataset-repo');
   return {
     name: 'local-dataset-middleware',
     configureServer(server) {
       server.middlewares.use('/dataset', createDatasetMiddleware(datasetRepoDir));
+      server.middlewares.use('/tools-dataset', createDatasetMiddleware(toolsDatasetRepoDir));
     },
     configurePreviewServer(server) {
       server.middlewares.use('/dataset', createDatasetMiddleware(datasetRepoDir));
+      server.middlewares.use('/tools-dataset', createDatasetMiddleware(toolsDatasetRepoDir));
     },
   };
 }

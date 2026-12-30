@@ -7,7 +7,7 @@ interface UseManifestResult {
   error: string | null;
 }
 
-let cachedManifest: DatasetManifest | null = null;
+const manifestCache = new Map<string, DatasetManifest>();
 
 function normalizeTreeNodes(nodes: FileTreeNode[]): FileTreeNode[] {
   return nodes.map((node) => {
@@ -41,14 +41,16 @@ function normalizeManifest(raw: Record<string, unknown>): DatasetManifest {
   };
 }
 
-export function useManifest(): UseManifestResult {
-  const [manifest, setManifest] = useState<DatasetManifest | null>(cachedManifest);
-  const [loading, setLoading] = useState<boolean>(!cachedManifest);
+export function useManifest(manifestUrl = '/dataset-manifest.json'): UseManifestResult {
+  const cached = manifestCache.get(manifestUrl) ?? null;
+  const [manifest, setManifest] = useState<DatasetManifest | null>(cached);
+  const [loading, setLoading] = useState<boolean>(!cached);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (cachedManifest) {
-      setManifest(cachedManifest);
+    const hit = manifestCache.get(manifestUrl);
+    if (hit) {
+      setManifest(hit);
       setLoading(false);
       return;
     }
@@ -59,7 +61,7 @@ export function useManifest(): UseManifestResult {
     async function load() {
       try {
         setLoading(true);
-        const res = await fetch('/dataset-manifest.json', {
+        const res = await fetch(manifestUrl, {
           signal: controller.signal,
         });
         if (!res.ok) {
@@ -67,7 +69,7 @@ export function useManifest(): UseManifestResult {
         }
         const raw = (await res.json()) as Record<string, unknown>;
         const normalized = normalizeManifest(raw);
-        cachedManifest = normalized;
+        manifestCache.set(manifestUrl, normalized);
         if (!cancelled) {
           setManifest(normalized);
           setError(null);
@@ -77,7 +79,7 @@ export function useManifest(): UseManifestResult {
           setError(
             err instanceof Error
               ? err.message
-              : 'Failed to load /dataset-manifest.json'
+              : `Failed to load ${manifestUrl}`
           );
         }
       } finally {

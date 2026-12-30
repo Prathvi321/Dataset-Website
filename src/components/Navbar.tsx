@@ -8,6 +8,7 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const isDataset = location.pathname.startsWith('/dataset');
+  const isTools = location.pathname.startsWith('/tools');
 
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-md">
@@ -33,7 +34,7 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden items-center md:flex">
+        <nav className="hidden items-center gap-2 md:flex">
           <Link
             to="/dataset"
             className={`inline-flex h-9 items-center rounded-lg border px-3.5 text-sm font-medium transition-all ${
@@ -43,6 +44,16 @@ export function Navbar() {
             }`}
           >
             Dataset Explorer
+          </Link>
+          <Link
+            to="/tools"
+            className={`inline-flex h-9 items-center rounded-lg border px-3.5 text-sm font-medium transition-all ${
+              isTools
+                ? 'border-[#2563EB]/30 bg-[#2563EB]/10 text-[#2563EB]'
+                : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50 hover:text-[#0F172A]'
+            }`}
+          >
+            Tools Dataset
           </Link>
         </nav>
 
@@ -69,6 +80,15 @@ export function Navbar() {
               }`}
             >
               Dataset Explorer
+            </Link>
+            <Link
+              to="/tools"
+              onClick={() => setMobileOpen(false)}
+              className={`rounded-lg px-3 py-2 text-sm font-medium ${
+                isTools ? 'bg-[#2563EB]/10 text-[#2563EB]' : 'text-slate-600'
+              }`}
+            >
+              Tools Dataset
             </Link>
           </div>
         </div>

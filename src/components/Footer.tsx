@@ -47,6 +47,26 @@ export function Footer() {
                 <span>Dataset GitHub Repository</span>
                 <ExternalLink className="h-3.5 w-3.5 text-slate-400" />
               </a>
+              <a
+                href={SITE_CONFIG.toolsHuggingfaceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-[#F8FAFC] px-3.5 py-2 text-xs font-medium text-[#0F172A] transition-colors hover:border-slate-300 hover:bg-slate-100"
+              >
+                <img src="/hf-logo.svg" alt="" className="h-4 w-4" />
+                <span>Tools HF Dataset</span>
+                <ExternalLink className="h-3.5 w-3.5 text-slate-400" />
+              </a>
+              <a
+                href={SITE_CONFIG.toolsDatasetGithubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-[#F8FAFC] px-3.5 py-2 text-xs font-medium text-[#0F172A] transition-colors hover:border-slate-300 hover:bg-slate-100"
+              >
+                <img src="/github-logo.svg" alt="" className="h-3.5 w-3.5" />
+                <span>Tools GitHub</span>
+                <ExternalLink className="h-3.5 w-3.5 text-slate-400" />
+              </a>
             </div>
           </div>
         </div>

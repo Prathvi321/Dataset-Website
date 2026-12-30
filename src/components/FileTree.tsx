@@ -31,9 +31,10 @@ interface FileTreeProps {
   extFilter: string;
   onExtFilterChange: (ext: string) => void;
   availableExtensions: string[];
+  hideMachineFilters?: boolean;
 }
 
-const MACHINE_FILTERS = ['ALL', 'BV100', 'EGP20', 'GD04-R2', 'GD04-R3', 'SC50', 'TC60', 'HD48', 'RW24', 'HT02'];
+const MACHINE_FILTERS = ['ALL', 'BV100', 'EGP20', 'GD04-R2', 'GD04-R3', 'SC50', 'TC60', 'HD48', 'RW24'];
 
 function renderFileIcon(name: string) {
   const kind = getInspectorKind(name);
@@ -189,6 +190,7 @@ export function FileTree({
   extFilter,
   onExtFilterChange,
   availableExtensions,
+  hideMachineFilters = false,
 }: FileTreeProps) {
   const [search, setSearch] = useState('');
   const [expandedDirs, setExpandedDirs] = useState<Set<string>>(
@@ -241,25 +243,27 @@ export function FileTree({
         </div>
 
         {/* Machine filter pills */}
-        <div className="flex flex-wrap gap-1">
-          {MACHINE_FILTERS.map((code) => {
-            const active = machineFilter === code;
-            return (
-              <button
-                key={code}
-                type="button"
-                onClick={() => onMachineFilterChange(code)}
-                className={`rounded-md border px-2 py-0.5 font-mono text-[10.5px] font-medium transition-colors ${
-                  active
-                    ? 'border-[#2563EB] bg-[#2563EB] text-white'
-                    : 'border-slate-200 bg-[#F8FAFC] text-slate-600 hover:bg-slate-100'
-                }`}
-              >
-                {code}
-              </button>
-            );
-          })}
-        </div>
+        {!hideMachineFilters && (
+          <div className="flex flex-wrap gap-1">
+            {MACHINE_FILTERS.map((code) => {
+              const active = machineFilter === code;
+              return (
+                <button
+                  key={code}
+                  type="button"
+                  onClick={() => onMachineFilterChange(code)}
+                  className={`rounded-md border px-2 py-0.5 font-mono text-[10.5px] font-medium transition-colors ${
+                    active
+                      ? 'border-[#2563EB] bg-[#2563EB] text-white'
+                      : 'border-slate-200 bg-[#F8FAFC] text-slate-600 hover:bg-slate-100'
+                  }`}
+                >
+                  {code}
+                </button>
+              );
+            })}
+          </div>
+        )}
 
         {/* Extension dropdown */}
         <div className="flex items-center justify-between gap-2">

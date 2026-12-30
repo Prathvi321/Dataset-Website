@@ -12,6 +12,7 @@ import {
   Layers,
   Minus,
   Sparkles,
+  Wrench,
 } from 'lucide-react';
 import { ExplodedPumpCard } from '../components/ExplodedPumpCard';
 import { MeshCompareCard } from '../components/MeshCompareCard';
@@ -154,7 +155,7 @@ export function HomePage() {
                   <strong className="font-semibold text-[#0F172A]">B-Rep geometry</strong>,{' '}
                   <strong className="font-semibold text-[#0F172A]">kinematic physics</strong>, and{' '}
                   <strong className="font-semibold text-[#0F172A]">material science</strong> across
-                  110 mechanical assemblies (8 standalone machines + HT02 102-tool pack).
+                  eight industrial mechanical assemblies.
                 </p>
               </div>
 
@@ -347,7 +348,7 @@ export function HomePage() {
                 Stage-5 Assemblies
               </span>
               <h2 className="text-2xl font-bold tracking-tight text-[#0F172A]">
-                9 Included Mechanical Entries (110 Assemblies)
+                8 Included Mechanical Assemblies
               </h2>
             </div>
             <Link
@@ -416,6 +417,35 @@ export function HomePage() {
                 </Link>
               );
             })}
+          </div>
+
+          {/* Dedicated Tools & Fasteners Companion Dataset Card */}
+          <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
+            <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
+              <div className="space-y-1.5">
+                <div className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-[#2563EB]">
+                  <Wrench className="h-3.5 w-3.5" />
+                  Companion Repository &bull; HT02
+                </div>
+                <h3 className="text-lg font-semibold text-[#0F172A]">
+                  Manual Hand Tools &amp; Fasteners CAD Dataset (102 Assemblies)
+                </h3>
+                <p className="max-w-2xl text-sm text-slate-600">
+                  Dedicated companion repository featuring 102 articulated hand
+                  tools, pliers, spanners, ratchets, hammers, and fasteners
+                  (2,903 files, 180 unique parts) in Stage-5 format.
+                </p>
+              </div>
+              <div className="flex shrink-0 flex-wrap items-center gap-2.5">
+                <Link
+                  to="/tools"
+                  className="inline-flex items-center gap-2 rounded-lg bg-[#2563EB] px-4 py-2.5 text-sm font-medium text-white shadow-xs transition-colors hover:bg-blue-700"
+                >
+                  Open Tools Explorer
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>

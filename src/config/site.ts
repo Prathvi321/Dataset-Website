@@ -29,6 +29,14 @@ const cleanHfUrl =
     ? rawHfUrl.replace(/\/+$/, '')
     : undefined;
 
+const rawToolsDatasetBase = (
+  import.meta.env.VITE_TOOLS_DATASET_BASE_URL as string | undefined
+)?.trim();
+
+const rawToolsHfUrl = (
+  import.meta.env.VITE_TOOLS_HF_DATASET_URL as string | undefined
+)?.trim();
+
 export const SITE_CONFIG = {
   brandName: 'Mechanical Intelligence CAD Dataset',
   shortName: 'MechIntel CAD',
@@ -46,6 +54,17 @@ export const SITE_CONFIG = {
       : import.meta.env.PROD
         ? 'https://huggingface.co/datasets/Prathvi892/mechanical-cad-dataset/resolve/main'
         : '/dataset',
+  toolsDatasetGithubUrl: 'https://github.com/Prathvi321/Tools-Dataset',
+  toolsHuggingfaceUrl:
+    rawToolsHfUrl && rawToolsHfUrl.length > 0
+      ? rawToolsHfUrl.replace(/\/+$/, '')
+      : 'https://huggingface.co/datasets/Prathvi892/tools-cad-dataset',
+  toolsDatasetBaseUrl:
+    rawToolsDatasetBase && rawToolsDatasetBase.length > 0
+      ? rawToolsDatasetBase.replace(/\/+$/, '')
+      : import.meta.env.PROD
+        ? 'https://huggingface.co/datasets/Prathvi892/tools-cad-dataset/resolve/main'
+        : '/tools-dataset',
 } as const;
 
 /**
@@ -60,6 +79,20 @@ export function resolveAssetUrl(relativePath: string): string {
     .map((segment) => encodeURIComponent(segment))
     .join('/');
   return `${SITE_CONFIG.datasetBaseUrl}/${encoded}`;
+}
+
+/**
+ * Resolve a tools-dataset-relative path against VITE_TOOLS_DATASET_BASE_URL
+ * (defaulting to "/tools-dataset" in dev and Hugging Face resolve/main in PROD).
+ */
+export function resolveToolsAssetUrl(relativePath: string): string {
+  const clean = relativePath.replace(/^\/+/, '');
+  if (!clean) return SITE_CONFIG.toolsDatasetBaseUrl;
+  const encoded = clean
+    .split('/')
+    .map((segment) => encodeURIComponent(segment))
+    .join('/');
+  return `${SITE_CONFIG.toolsDatasetBaseUrl}/${encoded}`;
 }
 
 export const MACHINES_OVERVIEW: MachineFallbackInfo[] = [
@@ -166,18 +199,5 @@ export const MACHINES_OVERVIEW: MachineFallbackInfo[] = [
     materials: '4140 Chrome-Moly Steel, 6150 Spring Steel, 1075 Carbon Steel',
     defaultGlbPath: 'machines/machine_007_ratchet_wrench_head/RW24-Motion.glb',
     animatedGlbPath: 'machines/machine_007_ratchet_wrench_head/RW24-Motion.glb',
-  },
-  {
-    id: 'HT02',
-    code: 'HT02',
-    name: 'Manual Hand Tools & Fasteners Pack — 102 CAD Assemblies',
-    folder: 'machines/HT02',
-    category: '102 Hand Tool & Fastener Assemblies',
-    summary:
-      'Comprehensive 102-assembly collection of manual hand tools, pliers, spanners, ratchets, hammers, clamps, and precision fasteners (180 unique parts).',
-    kinematics: 'Multi-axis articulated jaws, pivots, ratchets, and screw linkages',
-    materials: 'Cr-V Tool Steel, 1045 Carbon Steel, Ductile Cast Iron, Elastomer Grips',
-    defaultGlbPath: 'machines/HT02/machine_036_combination_pliers/assembly_full.glb',
-    animatedGlbPath: 'machines/HT02/machine_036_combination_pliers/assembly_full.glb',
   },
 ];
