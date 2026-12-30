@@ -19,6 +19,16 @@ const rawHfUrl = (
   import.meta.env.VITE_HF_DATASET_URL as string | undefined
 )?.trim();
 
+const cleanDatasetBase =
+  rawDatasetBase && !rawDatasetBase.includes('Prathvi892/CAD-Dataset')
+    ? rawDatasetBase.replace(/\/+$/, '')
+    : undefined;
+
+const cleanHfUrl =
+  rawHfUrl && !rawHfUrl.includes('Prathvi892/CAD-Dataset')
+    ? rawHfUrl.replace(/\/+$/, '')
+    : undefined;
+
 export const SITE_CONFIG = {
   brandName: 'Mechanical Intelligence CAD Dataset',
   shortName: 'MechIntel CAD',
@@ -27,12 +37,12 @@ export const SITE_CONFIG = {
   websiteGithubUrl: 'https://github.com/Prathvi321/Dataset-Website',
   datasetGithubUrl: 'https://github.com/Prathvi321/Dataset',
   huggingfaceUrl:
-    rawHfUrl && rawHfUrl.length > 0
-      ? rawHfUrl
+    cleanHfUrl && cleanHfUrl.length > 0
+      ? cleanHfUrl
       : 'https://huggingface.co/datasets/Prathvi892/mechanical-cad-dataset',
   datasetBaseUrl:
-    rawDatasetBase && rawDatasetBase.length > 0
-      ? rawDatasetBase.replace(/\/+$/, '')
+    cleanDatasetBase && cleanDatasetBase.length > 0
+      ? cleanDatasetBase
       : import.meta.env.PROD
         ? 'https://huggingface.co/datasets/Prathvi892/mechanical-cad-dataset/resolve/main'
         : '/dataset',
